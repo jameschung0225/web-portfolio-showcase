@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>세린 필라테스 &amp; 재활 — 도곡동 1:1 재활 필라테스</title>
+<meta name="description" content="통증 없이, 오래 쓰는 몸을 만듭니다. 도곡동 1:1 재활·체형 필라테스, 원장 직접 평가와 상담 예약.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C2E42'/%3E%3Ctext x='32' y='43' font-size='32' font-family='Georgia,serif' font-style='italic' text-anchor='middle' fill='%23F7F4EE'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Medium.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{
+  --bg:#F7F4EE;
+  --bg-2:#EFEBE2;
+  --paper:#FCFAF6;
+  --navy:#1C2E42;
+  --navy-2:#152435;
+  --ink:#1B2938;
+  --body:#485563;
+  --muted:#7A8590;
+  --sage:#7C9179;
+  --sage-soft:#E7ECE3;
+  --sage-deep:#5F755D;
+  --line:rgba(28,46,66,.15);
+  --line-soft:rgba(28,46,66,.09);
+  --pad:clamp(20px,5vw,72px);
+  --serif-kr:'Gowun Batang',serif;
+  --serif-en:'Cormorant Garamond',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;letter-spacing:-.015em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--navy);color:#fff}
+.wrap{max-width:1520px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.cg{font-family:var(--serif-en);font-weight:500;letter-spacing:.01em}
+.cg-i{font-family:var(--serif-en);font-style:italic;font-weight:400;letter-spacing:.01em}
+
+/* ---------- topbar / header ---------- */
+.topbar{background:var(--navy);color:#C8D1DA;font-size:11.5px;letter-spacing:.04em;padding:9px 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px}
+.topbar b{color:#F0EDE5;font-weight:500}
+.site-head{position:sticky;top:0;z-index:50;height:80px;display:flex;align-items:center;background:rgba(247,244,238,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .4s,background .4s}
+.site-head.scrolled{border-color:var(--line);background:rgba(247,244,238,.96)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;width:100%}
+.brand{display:flex;align-items:baseline;gap:10px}
+.brand .word{font-family:var(--serif-en);font-weight:600;font-size:28px;letter-spacing:.14em;line-height:1}
+.brand small{font-size:9.5px;letter-spacing:.22em;color:var(--muted);font-weight:600}
+.nav{display:flex;gap:30px;font-size:13.5px;font-weight:500;color:var(--body)}
+.nav a{position:relative;padding:4px 0;transition:color .25s}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--navy);transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.head-reserve{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#F4F1EA;font-size:13px;font-weight:600;padding:12px 20px;border-radius:2px;transition:background .3s,transform .3s}
+.head-reserve:hover{background:var(--sage-deep);transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{padding:clamp(36px,5vw,68px) 0 clamp(36px,5vw,64px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(28px,5vw,84px);align-items:center}
+.hero-copy .eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:clamp(20px,3vw,34px)}
+.hero-copy .eyebrow::before{content:"";width:32px;height:1px;background:var(--sage);opacity:.9}
+.hero h1{font-family:var(--serif-kr);font-weight:400;font-size:clamp(44px,6.6vw,100px);line-height:1.2;letter-spacing:-.045em;word-break:keep-all}
+.hero h1 em{font-style:normal;color:var(--sage-deep)}
+.hero h1 .en{display:block;font-family:var(--serif-en);font-style:italic;font-weight:400;font-size:.36em;letter-spacing:.01em;color:var(--muted);margin-top:.4em;line-height:1.3}
+.hero-lead{margin-top:clamp(20px,2.8vw,32px);max-width:440px;font-size:clamp(14.5px,1.12vw,16.5px);line-height:1.85;color:var(--body);word-break:keep-all}
+.hero-actions{display:flex;align-items:center;gap:12px;margin-top:clamp(24px,3.4vw,40px);flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:13.5px;font-weight:600;padding:15px 24px;border-radius:2px;background:var(--navy);color:#F7F4EE;border:1px solid var(--navy);cursor:pointer;transition:background .3s,border-color .3s,color .3s,transform .3s cubic-bezier(.16,1,.3,1)}
+.btn:hover{background:var(--sage-deep);border-color:var(--sage-deep);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--navy);border-color:var(--line)}
+.btn-line:hover{background:var(--navy);color:#F7F4EE;border-color:var(--navy)}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;font-size:12px;color:var(--muted)}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta i{width:5px;height:5px;border-radius:50%;background:var(--sage);display:block}
+.hero-figure{position:relative;padding-bottom:34px;padding-left:28px}
+.hero-main{position:relative;overflow:hidden;border-radius:2px;aspect-ratio:4/5;max-height:min(74vh,640px);width:100%;background:var(--bg-2)}
+.hero-main img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.8s cubic-bezier(.16,1,.3,1)}
+.hero-main:hover img{transform:scale(1)}
+.hero-inset{position:absolute;left:0;bottom:0;width:40%;max-width:220px;background:var(--bg);padding:8px}
+.hero-inset .ph{overflow:hidden;border-radius:2px;aspect-ratio:4/5}
+.hero-inset img{width:100%;height:100%;object-fit:cover}
+.hero-badge{position:absolute;right:-10px;top:36px;background:var(--paper);border:1px solid var(--line);padding:16px 18px;text-align:left;box-shadow:0 18px 34px -28px rgba(28,46,66,.4)}
+.hero-badge .n{font-family:var(--serif-en);font-size:34px;font-weight:500;line-height:1;color:var(--navy)}
+.hero-badge p{font-size:10.5px;letter-spacing:.04em;color:var(--muted);margin-top:5px;line-height:1.45}
+.hero-cap{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:10.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;padding-left:28px}
+
+/* ---------- trust bar ---------- */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(24px,3vw,36px) 0;background:var(--paper)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-item{padding:4px clamp(14px,2.4vw,36px);border-left:1px solid var(--line)}
+.trust-item:first-child{border-left:0;padding-left:0}
+.trust-item .n{font-family:var(--serif-en);font-size:clamp(30px,3.4vw,46px);font-weight:500;line-height:1;color:var(--navy);letter-spacing:-.01em}
+.trust-item .n small{font-family:'Pretendard';font-size:12px;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
+.trust-item p{font-size:12.5px;color:var(--body);margin-top:10px;line-height:1.5}
+
+/* ---------- section base ---------- */
+section{scroll-margin-top:96px}
+.sec{padding:clamp(64px,8.5vw,120px) 0}
+.sec-label{display:flex;align-items:center;gap:12px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(20px,2.6vw,34px)}
+.sec-label::before{content:"";width:28px;height:1px;background:var(--sage)}
+.sec-h2{font-family:var(--serif-kr);font-weight:400;font-size:clamp(30px,4.2vw,58px);line-height:1.25;letter-spacing:-.04em;word-break:keep-all}
+.sec-h2 .en{display:block;font-family:var(--serif-en);font-style:italic;font-weight:400;font-size:.38em;letter-spacing:.01em;color:var(--muted);margin-top:.45em;line-height:1.3}
+
+/* ---------- programs ---------- */
+.programs-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,88px);align-items:start;margin-top:clamp(24px,3.4vw,44px)}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-btn{width:100%;background:transparent;border:0;text-align:left;display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:baseline;padding:24px 4px;cursor:pointer}
+.acc-btn .no{font-family:var(--serif-en);font-size:16px;color:var(--sage-deep);letter-spacing:.02em}
+.acc-btn .title{font-family:var(--serif-kr);font-size:clamp(20px,2vw,28px);letter-spacing:-.025em;line-height:1.3;transition:color .3s}
+.acc-btn:hover .title{color:var(--sage-deep)}
+.acc-item.open .acc-btn .title{color:var(--navy)}
+.acc-btn .meta{font-size:12px;color:var(--muted);letter-spacing:.02em;white-space:nowrap}
+.acc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.16,1,.3,1)}
+.acc-item.open .acc-body{grid-template-rows:1fr}
+.acc-body > div{overflow:hidden}
+.acc-inner{padding:0 4px 26px 52px}
+.acc-inner p{font-size:14.5px;line-height:1.85;color:var(--body);word-break:keep-all;max-width:480px}
+.acc-facts{display:grid;grid-template-columns:76px 1fr;gap:8px 14px;margin-top:16px;font-size:13px;line-height:1.6}
+.acc-facts dt{color:var(--muted);font-size:11.5px;letter-spacing:.06em;padding-top:1px}
+.acc-facts dd{color:var(--ink)}
+.acc-facts .price{font-family:var(--serif-en);font-size:16px;letter-spacing:.01em}
+.prog-visual{position:sticky;top:110px}
+.prog-visual .ph{overflow:hidden;border-radius:2px;aspect-ratio:4/5;max-height:620px;background:var(--bg-2);position:relative}
+.prog-visual img{width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+.prog-visual .cap{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:10.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.prog-note{margin-top:18px;font-size:12.5px;color:var(--muted);line-height:1.7}
+
+/* ---------- director ---------- */
+.director{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dir-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,5vw,88px);align-items:start}
+.dir-figure{position:sticky;top:110px}
+.dir-figure .ph{overflow:hidden;border-radius:2px;aspect-ratio:4/5}
+.dir-figure img{width:100%;height:100%;object-fit:cover}
+.dir-figure .cap{display:flex;justify-content:space-between;margin-top:12px;font-size:10.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.dir-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.dir-head h3{font-family:var(--serif-kr);font-weight:400;font-size:clamp(26px,2.8vw,38px);letter-spacing:-.03em}
+.dir-head span{font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.dir-quote{font-family:var(--serif-kr);font-size:clamp(20px,2.2vw,30px);line-height:1.55;letter-spacing:-.03em;color:var(--navy);margin-top:22px;padding-left:20px;border-left:2px solid var(--sage);word-break:keep-all}
+.dir-bio{display:grid;grid-template-columns:1fr 1fr;gap:18px clamp(20px,3vw,44px);margin-top:26px;font-size:14px;line-height:1.85;color:var(--body);word-break:keep-all}
+.dir-list{margin-top:34px;border-top:1px solid var(--line)}
+.dir-list li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px;line-height:1.6;align-items:baseline}
+.dir-list .y{font-family:var(--serif-en);font-size:16px;color:var(--sage-deep);letter-spacing:.02em}
+.dir-list li:first-child .y{font-family:'Pretendard';font-size:11.5px}
+
+/* ---------- space ---------- */
+.space-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(14px,2vw,28px);margin-top:clamp(24px,3.4vw,44px);align-items:start}
+.space-main{grid-column:1/8}
+.space-main .ph{overflow:hidden;border-radius:2px;aspect-ratio:4/3}
+.space-side{grid-column:9/13;display:flex;flex-direction:column;gap:clamp(16px,2.4vw,28px);padding-top:clamp(0px,4vw,48px)}
+.space-side p{font-size:14.5px;line-height:1.85;color:var(--body);word-break:keep-all}
+.space-side .ph{overflow:hidden;border-radius:2px;aspect-ratio:4/3}
+.space-main img,.space-side img{width:100%;height:100%;object-fit:cover;transition:transform 1.5s cubic-bezier(.16,1,.3,1)}
+.space-main .ph:hover img,.space-side .ph:hover img{transform:scale(1.03)}
+.cap{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-size:10.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.amenities{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line);margin-top:4px}
+.amenities li{font-size:12.5px;color:var(--body);padding:10px 0;border-bottom:1px solid var(--line-soft)}
+.amenities li span{color:var(--muted);margin-right:6px;font-size:10.5px;letter-spacing:.06em}
+
+/* ---------- booking (dark) ---------- */
+.booking{background:var(--navy);color:#EEF0EB;position:relative;overflow:hidden}
+.booking::after{content:"SERIN";position:absolute;right:-2%;bottom:-8%;font-family:var(--serif-en);font-size:clamp(180px,30vw,460px);font-weight:500;letter-spacing:.06em;color:rgba(247,244,238,.035);line-height:1;pointer-events:none}
+.booking .wrap{position:relative;z-index:1;padding-top:clamp(64px,8vw,112px);padding-bottom:clamp(64px,8vw,112px)}
+.booking .sec-label{color:#93A3B4}
+.booking .sec-label::before{background:#8FA58B}
+.booking-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,5vw,88px);align-items:start;margin-top:clamp(20px,3vw,40px)}
+.booking-info h2{font-family:var(--serif-kr);font-weight:400;font-size:clamp(32px,4.2vw,58px);line-height:1.25;letter-spacing:-.04em;word-break:keep-all;color:#F6F3EC}
+.booking-info h2 em{font-style:normal;color:#9BB297}
+.booking-info > p{font-size:14.5px;line-height:1.85;color:#B7C2CE;margin-top:22px;max-width:400px;word-break:keep-all}
+.booking-facts{margin-top:34px;border-top:1px solid rgba(238,240,235,.2)}
+.booking-facts li{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(238,240,235,.13);font-size:13px;line-height:1.65;color:#D6DDE4}
+.booking-facts li span:first-child{color:#8FA0B1;font-size:11.5px;letter-spacing:.06em}
+.booking-card{background:var(--paper);color:var(--ink);border-radius:2px;padding:clamp(22px,3vw,40px);box-shadow:0 30px 60px -40px rgba(0,0,0,.6)}
+.b-step + .b-step{margin-top:24px}
+.b-step .st{display:flex;align-items:baseline;gap:9px;font-size:11.5px;font-weight:600;letter-spacing:.1em;color:var(--muted);margin-bottom:11px;text-transform:uppercase}
+.b-step .st i{font-family:var(--serif-en);font-size:15px;font-style:normal;color:var(--sage-deep);letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:2px;padding:10px 14px;font-size:13px;cursor:pointer;transition:background .22s,color .22s,border-color .22s;line-height:1.3;text-align:left}
+.chip:hover{border-color:var(--navy)}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#F7F4EE}
+.chip small{display:block;font-size:10.5px;opacity:.65;margin-top:1px}
+.chip.date{min-width:88px;text-align:center;padding:10px 12px}
+.chip.date .d{display:block;font-size:13px;font-weight:600}
+.chip.date .w{display:block;font-size:10.5px;opacity:.6;margin-top:1px}
+.chip.date:disabled{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+.chip.time{font-variant-numeric:tabular-nums;min-width:74px;text-align:center}
+.b-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.field input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);padding:9px 0 10px;font-size:15px;outline:none;border-radius:0;transition:border-color .3s}
+.field input:focus{border-color:var(--sage-deep)}
+.field input::placeholder{color:#A9B0B7}
+.b-summary{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:24px;padding:14px 16px;background:var(--sage-soft);font-size:13px;color:var(--navy)}
+.b-summary b{font-weight:600}
+.b-summary .ph-text{color:var(--muted)}
+.booking-card .btn{width:100%;margin-top:16px;padding:17px 24px}
+.b-note{margin-top:12px;font-size:11.5px;color:var(--muted);text-align:center;line-height:1.65}
+.b-done{display:none;margin-top:16px;border:1px solid var(--sage);background:var(--sage-soft);padding:18px 20px;font-size:13.5px;line-height:1.75;color:var(--navy)}
+.b-done strong{display:block;font-family:var(--serif-kr);font-size:18px;font-weight:400;margin-bottom:3px}
+
+/* ---------- FAQ ---------- */
+.faq-wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,88px);align-items:start}
+.faq{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:transparent;border:0;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 2px;font-size:15.5px;font-weight:600;letter-spacing:-.02em;cursor:pointer}
+.faq-q .plus{width:20px;height:20px;flex:none;position:relative;color:var(--muted);transition:transform .4s cubic-bezier(.16,1,.3,1),color .3s}
+.faq-q .plus::before,.faq-q .plus::after{content:"";position:absolute;inset:50% 0 auto 0;height:1.4px;background:currentColor;transform:translateY(-50%);transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.faq-q .plus::after{transform:translateY(-50%) rotate(90deg)}
+.faq-item.open .plus{transform:rotate(45deg);color:var(--sage-deep)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.16,1,.3,1)}
+.faq-a > div{overflow:hidden}
+.faq-a p{padding:0 2px 22px;font-size:14px;line-height:1.85;color:var(--body);max-width:640px;word-break:keep-all}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+
+/* ---------- visit ---------- */
+.visit{background:var(--paper);border-top:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5vw,80px);margin-top:clamp(24px,3.4vw,44px);align-items:stretch}
+.visit-list{border-top:1px solid var(--line)}
+.visit-list li{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:17px 0;border-bottom:1px solid var(--line-soft);font-size:14px;line-height:1.7}
+.visit-list .k{font-size:11.5px;letter-spacing:.08em;color:var(--muted);font-weight:600;padding-top:2px}
+.visit-list .v strong{font-weight:600}
+.visit-list .v small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.map-box{position:relative;min-height:400px;border:1px solid var(--line);overflow:hidden;background:var(--bg-2)}
+.map-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) sepia(.14) contrast(1.02) brightness(1.03)}
+.map-tag{position:absolute;left:16px;bottom:16px;z-index:2;background:var(--paper);border:1px solid var(--line);padding:10px 14px;font-size:11.5px;letter-spacing:.04em;display:flex;gap:8px;align-items:center}
+.map-tag i{width:6px;height:6px;border-radius:50%;background:var(--sage-deep);display:block}
+
+/* ---------- footer ---------- */
+footer{background:var(--navy);color:#C7D0D9;padding:clamp(44px,5vw,72px) 0 30px;overflow:hidden}
+.foot-top{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:28px;padding-bottom:clamp(32px,4vw,52px);border-bottom:1px solid rgba(238,240,235,.16)}
+.foot-top .brand .word{color:#F4F1EA}
+.foot-top .brand small{color:#8FA0B1}
+.foot-top p{font-size:13px;color:#98A7B6;line-height:1.8;max-width:300px;margin-top:14px;word-break:keep-all}
+.foot-top h4{font-size:11px;letter-spacing:.16em;color:#8496A8;font-weight:600;margin-bottom:14px;text-transform:uppercase}
+.foot-top li{font-size:13px;line-height:2.05;color:#C7D0D9}
+.foot-top a:hover{color:#fff}
+.foot-word{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:clamp(20px,3vw,36px)}
+.foot-word .w{font-family:var(--serif-en);font-weight:500;font-size:clamp(88px,19vw,280px);line-height:.82;letter-spacing:.08em;color:#EEF0EB}
+.foot-word p{font-size:11.5px;line-height:1.75;color:#8496A8;max-width:260px;text-align:right;padding-bottom:8px}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11.5px;color:#8496A8;margin-top:20px}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1.05s cubic-bezier(.16,1,.3,1),transform 1.05s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+.reveal-img{clip-path:inset(0 0 100% 0);transition:clip-path 1.35s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.reveal-img.in{clip-path:inset(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){.reveal,.reveal-img{opacity:1;transform:none;clip-path:none;transition:none}.hero-main img{transform:none}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){.nav{display:none}}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+  .hero-figure{padding-left:0;padding-right:24px}
+  .hero-cap{padding-left:0}
+  .hero-badge{right:0;top:20px}
+  .trust-grid{grid-template-columns:1fr 1fr;gap:22px 0}
+  .trust-item:nth-child(3){border-left:0;padding-left:0}
+  .programs-grid{grid-template-columns:1fr}
+  .prog-visual{position:static;order:-1}
+  .prog-visual .ph{aspect-ratio:16/10;max-height:340px}
+  .dir-grid{grid-template-columns:1fr;gap:32px}
+  .dir-figure{position:static;max-width:460px}
+  .space-main,.space-side{grid-column:1/-1}
+  .space-side{padding-top:0}
+  .booking-grid{grid-template-columns:1fr}
+  .faq-wrap{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr 1fr}
+  .foot-top > div:first-child{grid-column:1/-1}
+  .foot-word{flex-direction:column;align-items:flex-start}
+  .foot-word p{text-align:left;padding-bottom:0}
+}
+@media (max-width:560px){
+  .topbar .wrap span:last-child{display:none}
+  .site-head{height:64px}
+  .brand .word{font-size:24px}
+  .hero h1{font-size:clamp(40px,12.4vw,60px)}
+  .hero-figure{padding-right:0}
+  .hero-badge{position:static;display:inline-flex;gap:12px;align-items:center;margin-top:14px;box-shadow:none;width:100%;padding:14px 16px}
+  .hero-badge .n{font-size:28px}
+  .hero-badge p{margin-top:0}
+  .dir-bio{grid-template-columns:1fr}
+  .b-fields{grid-template-columns:1fr}
+  .acc-btn{grid-template-columns:30px 1fr;}
+  .acc-btn .meta{grid-column:2;font-size:11.5px;margin-top:-4px}
+  .acc-inner{padding-left:42px}
+  .amenities{grid-template-columns:1fr}
+  .visit-list li{grid-template-columns:74px 1fr}
+  .trust-grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><b>도곡역 3번 출구 도보 3분</b> · 1:1 예약제 운영</span>
+    <span>평일 09:00 – 21:00 · 토요일 09:00 – 15:00</span>
+  </div>
+</div>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap">
+    <a href="#" class="brand"><span class="word">SERIN</span><small>PILATES &amp; REHAB</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#programs">프로그램</a>
+      <a href="#director">원장 소개</a>
+      <a href="#space">공간</a>
+      <a href="#booking">이용 안내</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+    <a href="#booking" class="head-reserve">상담 예약 <span>↘</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow reveal">Serin Pilates &amp; Rehab — Dogok, Seoul</div>
+          <h1 class="reveal" style="--d:100ms">
+            통증 없이,<br><em>오래 쓰는</em> 몸을<br>만듭니다.
+            <span class="en">Move well, live longer.</span>
+          </h1>
+          <p class="hero-lead reveal" style="--d:200ms">
+            단순히 예뻐 보이는 몸이 아니라, 일상에서 통증 없이 움직일 수 있는 몸.
+            첫 방문 시 1:1 자세·움직임 평가를 바탕으로 나에게 맞는 운동을 설계합니다.
+          </p>
+          <div class="hero-actions reveal" style="--d:280ms">
+            <a href="#booking" class="btn">상담 예약하기</a>
+            <a href="#programs" class="btn btn-line">프로그램 보기</a>
+          </div>
+          <div class="hero-meta reveal" style="--d:340ms">
+            <span><i></i>국가공인 필라테스 강사 3인</span>
+            <span><i></i>재활운동학 석사 원장</span>
+            <span><i></i>누적 수업 12,000회</span>
+          </div>
+        </div>
+        <figure class="hero-figure reveal-img" style="--d:120ms">
+          <div class="hero-main"><img src="/assets/img/clinic/studio.jpg" alt="자연광이 드는 세린 필라테스 스튜디오"></div>
+          <div class="hero-inset"><div class="ph"><img src="/assets/img/clinic/detail.jpg" alt="리포머 스트랩을 조절하는 손"></div></div>
+          <div class="hero-badge"><div class="n">94%</div><p>수강생 재등록률<br>2025년 기준</p></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-grid">
+        <div class="trust-item reveal"><div class="n">12,000<small>+</small></div><p>누적 수업 횟수</p></div>
+        <div class="trust-item reveal" style="--d:80ms"><div class="n">94<small>%</small></div><p>수강생 재등록률</p></div>
+        <div class="trust-item reveal" style="--d:160ms"><div class="n">1:1</div><p>원장 직접 평가 · 전담제</p></div>
+        <div class="trust-item reveal" style="--d:240ms"><div class="n">3<small>인</small></div><p>재활·산전산후 전문 강사진</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROGRAMS -->
+  <section class="sec" id="programs">
+    <div class="wrap">
+      <div class="sec-label reveal">01 — Program</div>
+      <h2 class="sec-h2 reveal">나에게 맞는 프로그램<span class="en">Find your program</span></h2>
+      <div class="programs-grid">
+        <div class="acc reveal">
+          <div class="acc-item open" data-img="/assets/img/clinic/detail.jpg" data-cap="01 — Reformer detail">
+            <button class="acc-btn" type="button" aria-expanded="true">
+              <span class="no">01</span>
+              <span class="title">1:1 재활 필라테스</span>
+              <span class="meta">50분 · 1:1</span>
+            </button>
+            <div class="acc-body"><div><div class="acc-inner">
+              <p>통증과 불편함이 있는 분을 위한 개인 수업입니다. 첫 방문 시 자세와 움직임 평가를 진행하고, 재활 운동 원리에 기초해 단계별 프로그램을 설계합니다.</p>
+              <dl class="acc-facts">
+                <dt>추천 대상</dt><dd>허리·어깨·무릎 통증, 수술 후 회복, 오래 앉아 일하는 분</dd>
+                <dt>수업 구성</dt><dd>평가 10분 + 운동 40분 · 주 2회 권장</dd>
+                <dt>수강료</dt><dd class="price">1회 80,000원 · 10회 720,000원</dd>
+              </dl>
+            </div></div></div>
+          </div>
+          <div class="acc-item" data-img="/assets/img/clinic/studio.jpg" data-cap="02 — Studio">
+            <button class="acc-btn" type="button" aria-expanded="false">
+              <span class="no">02</span>
+              <span class="title">체형 · 자세 교정</span>
+              <span class="meta">50분 · 1:1</span>
+            </button>
+            <div class="acc-body"><div><div class="acc-inner">
+              <p>라운드 숄더, 거북목, 골반 틀어짐처럼 일상의 습관에서 비롯된 불균형을 바로 잡습니다. 근육의 긴장을 풀고 약한 부위를 깨우는 데 집중합니다.</p>
+              <dl class="acc-facts">
+                <dt>추천 대상</dt><dd>자세가 신경 쓰이거나, 계속되는 피로감이 있는 분</dd>
+                <dt>수업 구성</dt><dd>정적 평가 + 리포머·소도구 운동 · 주 2회 권장</dd>
+                <dt>수강료</dt><dd class="price">1회 75,000원 · 10회 680,000원</dd>
+              </dl>
+            </div></div></div>
+          </div>
+          <div class="acc-item" data-img="/assets/img/clinic/director.jpg" data-cap="03 — Prenatal &amp; postnatal">
+            <button class="acc-btn" type="button" aria-expanded="false">
+              <span class="no">03</span>
+              <span class="title">산전 · 산후 케어</span>
+              <span class="meta">50분 · 1:1</span>
+            </button>
+            <div class="acc-body"><div><div class="acc-inner">
+              <p>임신 중 안전하게 할 수 있는 운동법부터, 출산 후 골반 회복과 복부 코어 강화까지 시기별로 나누어 함께합니다. 산부인과 소견을 확인한 뒤 진행합니다.</p>
+              <dl class="acc-facts">
+                <dt>추천 대상</dt><dd>임신 준비 중 · 임신 중 · 출산 후 6주 이상</dd>
+                <dt>수업 구성</dt><dd>컨디션 체크 + 호흡·골반저근·코어 운동</dd>
+                <dt>수강료</dt><dd class="price">1회 75,000원 · 10회 680,000원</dd>
+              </dl>
+            </div></div></div>
+          </div>
+          <div class="acc-item" data-img="/assets/img/clinic/studio.jpg" data-cap="04 — Semi-private">
+            <button class="acc-btn" type="button" aria-expanded="false">
+              <span class="no">04</span>
+              <span class="title">세미 프라이빗</span>
+              <span class="meta">50분 · 2:1</span>
+            </button>
+            <div class="acc-body"><div><div class="acc-inner">
+              <p>두 분이 함께하는 그룹 수업입니다. 같은 동작이라도 개인별 난이도와 강도를 세심하게 조절해 진행합니다. 가족·친구와 함께 등록하시면 좋습니다.</p>
+              <dl class="acc-facts">
+                <dt>추천 대상</dt><dd>1:1은 부담스럽지만 꾸준히 운동하고 싶은 분</dd>
+                <dt>수업 구성</dt><dd>2인 1조 · 두 분의 일정에 맞춰 예약</dd>
+                <dt>수강료</dt><dd class="price">1회 55,000원 · 10회 480,000원</dd>
+              </dl>
+            </div></div></div>
+          </div>
+        </div>
+        <div class="prog-visual reveal" style="--d:120ms">
+          <div class="ph"><img id="progImg" src="/assets/img/clinic/detail.jpg" alt="리포머 스트랩을 조절하는 모습"></div>
+          <div class="cap"><span id="progCap">01 — Reformer detail</span><span>SERIN</span></div>
+          <p class="prog-note">* 모든 프로그램은 첫 방문 시 1:1 평가(약 20분) 후 시작합니다. 상담만 원하셔도 괜찮습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECTOR -->
+  <section class="sec director" id="director">
+    <div class="wrap">
+      <div class="sec-label reveal">02 — Director</div>
+      <div class="dir-grid">
+        <figure class="dir-figure reveal-img">
+          <div class="ph"><img src="/assets/img/clinic/director.jpg" alt="세린 필라테스 김세린 대표 원장"></div>
+          <div class="cap"><span>Kim Serin — Director</span><span>2026</span></div>
+        </figure>
+        <div>
+          <div class="dir-head reveal">
+            <h3>김세린 대표 원장</h3>
+            <span>재활운동학 석사 · PMA-CPT</span>
+          </div>
+          <p class="dir-quote reveal" style="--d:80ms">“몸은 고쳐지는 게 아니라, 다시 쓰이는 습관을 만드는 것입니다.”</p>
+          <div class="dir-bio">
+            <p class="reveal" style="--d:120ms">
+              재활운동을 전공하고 10년 넘게 병원과 전문 센터에서 일했습니다.
+              통증이 사라지는 것에서 멈추지 않고, 같은 자세와 습관이 다시 통증을 만들지 않도록
+              일상에서 쓸 수 있는 움직임을 가르칩니다.
+            </p>
+            <p class="reveal" style="--d:180ms">
+              상태가 좋지 않은 날에는 무리하게 운동하지 않습니다. 그날의 몸 상태를 먼저 살피고,
+              작은 변화라도 매주 기록하며 함께 조정합니다.
+            </p>
+          </div>
+          <ul class="dir-list">
+            <li class="reveal"><span class="y">학력</span><span>체육학 학사 · 재활운동학 석사</span></li>
+            <li class="reveal"><span class="y">2016</span><span>국제 필라테스 연맹(PMA) 인증 강사 PMA-CPT</span></li>
+            <li class="reveal"><span class="y">2018</span><span>前 강남 재활운동 센터 수석 강사</span></li>
+            <li class="reveal"><span class="y">2019</span><span>세린 필라테스 &amp; 재활 개원</span></li>
+            <li class="reveal"><span class="y">2021</span><span>한국재활운동학회 정회원</span></li>
+            <li class="reveal"><span class="y">2023</span><span>산전·산후 필라테스 전문 과정 수료</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPACE -->
+  <section class="sec" id="space">
+    <div class="wrap">
+      <div class="sec-label reveal">03 — Space</div>
+      <h2 class="sec-h2 reveal">조용하고, 단정한 공간.<span class="en">A quiet space to move</span></h2>
+      <div class="space-grid">
+        <div class="space-main reveal-img">
+          <div class="ph"><img src="/assets/img/clinic/studio.jpg" alt="리포머 두 대가 놓인 세린 필라테스 스튜디오"></div>
+          <div class="cap"><span>Serin Studio — Dogok</span><span>스튜디오 전경</span></div>
+        </div>
+        <div class="space-side">
+          <p class="reveal">한 타임에 최대 두 분만 수업합니다. 넓은 창으로 들어오는 자연광과 조용한 음악, 바닥 난방이 냉기 없는 연습실을 만들어 줍니다. 수업이 끝난 뒤에는 개인 탈의실과 샤워실을 편하게 이용하세요.</p>
+          <div class="reveal-img" style="--d:120ms">
+            <div class="ph"><img src="/assets/img/clinic/detail.jpg" alt="우드 리포머의 스트랩 디테일"></div>
+            <div class="cap"><span>Detail — Wooden reformer</span><span>02</span></div>
+          </div>
+          <ul class="amenities reveal">
+            <li><span>01</span>개인 탈의실 · 샤워실</li>
+            <li><span>02</span>수건 · 위생 용품 제공</li>
+            <li><span>03</span>건물 뒤 주차 2대 (예약제)</li>
+            <li><span>04</span>1:1 전담 예약제 운영</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking" id="booking">
+    <div class="wrap">
+      <div class="sec-label reveal">04 — Reservation</div>
+      <div class="booking-grid">
+        <div class="booking-info reveal">
+          <h2>첫 상담은<br><em>30분, 무료</em>입니다.</h2>
+          <p>어떤 운동을 해야 할지 모르겠다면 우선 상담부터 받아 보세요. 원장이 직접 자세를 살펴보고, 필요한 프로그램과 횟수를 솔직하게 안내해 드립니다.</p>
+          <ul class="booking-facts">
+            <li><span>상담 시간</span><span>30분 · 원장 직접 진행</span></li>
+            <li><span>상담 비용</span><span>무료 (당일 프로그램 등록 시 평가비 면제)</span></li>
+            <li><span>수업 시간</span><span>월–금 09:00–21:00 · 토 09:00–15:00</span></li>
+            <li><span>취소 규정</span><span>수업 하루 전까지 무료 · 당일 취소 1회 차감</span></li>
+          </ul>
+        </div>
+        <div class="reveal" style="--d:120ms">
+          <form class="booking-card" id="bookingForm" novalidate>
+            <div class="b-step">
+              <div class="st"><i>01</i> 프로그램 선택</div>
+              <div class="chips" id="progChips" role="group" aria-label="프로그램 선택">
+                <button type="button" class="chip on" data-prog="1:1 재활 필라테스">1:1 재활 필라테스</button>
+                <button type="button" class="chip" data-prog="체형 · 자세 교정">체형 · 자세 교정</button>
+                <button type="button" class="chip" data-prog="산전 · 산후 케어">산전 · 산후 케어</button>
+                <button type="button" class="chip" data-prog="세미 프라이빗">세미 프라이빗</button>
+                <button type="button" class="chip" data-prog="첫 상담 (무료)">첫 상담 (무료)</button>
+              </div>
+            </div>
+            <div class="b-step">
+              <div class="st"><i>02</i> 날짜 선택</div>
+              <div class="chips" id="dateChips" role="group" aria-label="날짜 선택"></div>
+            </div>
+            <div class="b-step">
+              <div class="st"><i>03</i> 시간 선택</div>
+              <div class="chips" id="timeChips" role="group" aria-label="시간 선택">
+                <button type="button" class="chip time" data-time="10:00">10:00</button>
+                <button type="button" class="chip time" data-time="11:30">11:30</button>
+                <button type="button" class="chip time" data-time="13:00">13:00</button>
+                <button type="button" class="chip time" data-time="14:30">14:30</button>
+                <button type="button" class="chip time" data-time="16:00">16:00</button>
+                <button type="button" class="chip time" data-time="17:30">17:30</button>
+                <button type="button" class="chip time" data-time="19:00">19:00</button>
+              </div>
+            </div>
+            <div class="b-fields">
+              <div class="field"><label for="bName">이름</label><input type="text" id="bName" placeholder="홍길동" required></div>
+              <div class="field"><label for="bPhone">연락처</label><input type="tel" id="bPhone" placeholder="010-0000-0000" required></div>
+            </div>
+            <div class="b-summary" id="bSummary">
+              <span class="ph-text">프로그램 · 날짜 · 시간을 선택해 주세요</span>
+            </div>
+            <button type="submit" class="btn">예약 신청하기</button>
+            <p class="b-note">신청 후 원장이 확인 전화를 드려 예약을 확정합니다. · 본 페이지는 포트폴리오 데모입니다.</p>
+            <div class="b-done" id="bDone" role="status">
+              <strong>예약 신청이 접수되었습니다.</strong>
+              확인 후 1영업일 안에 연락드릴게요. (데모 화면에서는 실제 전송되지 않습니다.)
+              <div id="bDoneSum" style="margin-top:8px;font-size:12.5px;color:var(--body)"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="faq-wrap">
+        <div>
+          <div class="sec-label reveal">05 — FAQ</div>
+          <h2 class="sec-h2 reveal">자주 묻는 질문<span class="en">Before your first visit</span></h2>
+        </div>
+        <div class="faq reveal">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" aria-expanded="true">첫 방문 시 무엇을 준비하나요?<span class="plus"></span></button>
+            <div class="faq-a"><div><p>움직이기 편한 복장과 미끄럼 방지 양말(또는 맨발)만 있으면 됩니다. 첫 10–20분은 상담과 자세 평가로 진행하고, 이후 가볍게 운동을 시작합니다. 수건은 스튜디오에서 준비해 드립니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">운동을 처음 접해도 괜찮을까요?<span class="plus"></span></button>
+            <div class="faq-a"><div><p>네, 대부분의 수강생이 필라테스가 처음입니다. 1:1로 진행하기 때문에 모든 동작을 개인 컨디션에 맞춰 조절합니다. 무리한 동작은 절대 권하지 않습니다.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">주차는 가능한가요?<span class="plus"></span></button>
+            <div class="faq-a"><div><p>건물 뒤 주차 공간 2대를 예약제로 운영합니다. 예약 시 미리 말씀해 주시고, 만차일 경우 도보 2분 거리의 도곡공영주차장을 이용해 주세요.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">예약 변경이나 취소는 어떻게 하나요?<span class="plus"></span></button>
+            <div class="faq-a"><div><p>수업 하루 전까지는 무료로 변경·취소할 수 있습니다. 수업 당일 취소나 노쇼의 경우 1회 수업이 차감됩니다. 갑작스러운 컨디션 난조는 최대한 빨리 연락해 주시면 조정해 드립니다.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="sec visit" id="visit">
+    <div class="wrap">
+      <div class="sec-label reveal">06 — Visit</div>
+      <h2 class="sec-h2 reveal">오시는 길<span class="en">Find Serin in Dogok</span></h2>
+      <div class="visit-grid">
+        <ul class="visit-list reveal">
+          <li><span class="k">주소</span><span class="v"><strong>서울 강남구 도곡로 205, 세린빌딩 3층</strong><small>도곡역 3번 출구에서 도보 3분</small></span></li>
+          <li><span class="k">운영 시간</span><span class="v"><strong>월–금 09:00 – 21:00</strong><small>토요일 09:00 – 15:00 · 일요일·공휴일 휴무</small></span></li>
+          <li><span class="k">예약 안내</span><span class="v"><strong>전 시간 예약제로 운영합니다</strong><small>첫 상담은 무료 · 온라인 예약 신청 후 전화 확정</small></span></li>
+          <li><span class="k">주차</span><span class="v"><strong>건물 뒤 2대 (예약제)</strong><small>만차 시 도곡공영주차장 이용 (도보 2분)</small></span></li>
+          <li><span class="k">문의</span><span class="v"><strong>카카오톡 채널 @serinpilates</strong><small>운영 시간 내 순차 답변 · 인스타그램 @serin.pilates</small></span></li>
+        </ul>
+        <div class="map-box reveal" style="--d:120ms">
+          <iframe title="세린 필라테스 위치 지도" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=127.0495%2C37.4855%2C127.0615%2C37.4955&amp;layer=mapnik&amp;marker=37.4903%2C127.0555"></iframe>
+          <div class="map-tag"><i></i>SERIN PILATES &amp; REHAB · 도곡동</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#" class="brand"><span class="word">SERIN</span><small>PILATES &amp; REHAB</small></a>
+        <p>통증 없이 오래 쓰는 몸을 만드는 도곡동 1:1 재활·체형 필라테스 스튜디오입니다.</p>
+      </div>
+      <div>
+        <h4>Program</h4>
+        <ul>
+          <li><a href="#programs">1:1 재활 필라테스</a></li>
+          <li><a href="#programs">체형 · 자세 교정</a></li>
+          <li><a href="#programs">산전 · 산후 케어</a></li>
+          <li><a href="#programs">세미 프라이빗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#director">원장 소개</a></li>
+          <li><a href="#space">공간 안내</a></li>
+          <li><a href="#booking">상담 예약</a></li>
+          <li><a href="#visit">오시는 길</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-word">
+      <span class="w">SERIN</span>
+      <p>본 페이지는 웹 제작 포트폴리오용 데모 사이트입니다. 실제 스튜디오·브랜드가 아니며, 표시된 정보는 예시입니다.</p>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 SERIN PILATES &amp; REHAB. All rights reserved.</span>
+      <span>Dogok-dong, Gangnam-gu, Seoul</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var head = document.getElementById('siteHead');
+  var onScroll = function(){ head.classList.toggle('scrolled', window.scrollY > 8); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.08, rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal,.reveal-img').forEach(function(el){ io.observe(el); });
+
+  // program accordion
+  var accItems = Array.prototype.slice.call(document.querySelectorAll('.acc-item'));
+  var progImg = document.getElementById('progImg'), progCap = document.getElementById('progCap');
+  accItems.forEach(function(item){
+    var btn = item.querySelector('.acc-btn');
+    btn.addEventListener('click', function(){
+      accItems.forEach(function(it){ it.classList.remove('open'); it.querySelector('.acc-btn').setAttribute('aria-expanded','false'); });
+      item.classList.add('open'); btn.setAttribute('aria-expanded','true');
+      progImg.style.opacity = '0';
+      setTimeout(function(){ progImg.src = item.dataset.img; progImg.alt = item.dataset.cap; progCap.textContent = item.dataset.cap; progImg.style.opacity = '1'; }, 200);
+    });
+  });
+
+  // booking
+  var progChips = Array.prototype.slice.call(document.querySelectorAll('#progChips .chip'));
+  var dateChips = document.getElementById('dateChips');
+  var timeChips = Array.prototype.slice.call(document.querySelectorAll('#timeChips .chip'));
+  var state = { prog: '1:1 재활 필라테스', date: null, time: null };
+
+  progChips.forEach(function(c){
+    c.addEventListener('click', function(){
+      progChips.forEach(function(x){ x.classList.toggle('on', x === c); });
+      state.prog = c.dataset.prog; renderSummary();
+    });
+  });
+
+  // dates: tomorrow ~ +7 days, Sunday disabled
+  var days = ['일','월','화','수','목','금','토'];
+  var pad = function(n){ return n < 10 ? '0' + n : '' + n; };
+  var base = new Date(); base.setHours(0,0,0,0);
+  var count = 0;
+  for(var i = 1; i <= 10 && count < 7; i++){
+    var d = new Date(base.getTime() + i * 86400000);
+    var isSun = d.getDay() === 0;
+    if(isSun) continue;
+    count++;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'chip date';
+    btn.dataset.date = d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+    btn.dataset.label = pad(d.getMonth()+1) + '.' + pad(d.getDate()) + ' (' + days[d.getDay()] + ')';
+    btn.dataset.day = d.getDay();
+    btn.innerHTML = '<span class="d">' + pad(d.getMonth()+1) + '.' + pad(d.getDate()) + '</span><span class="w">' + days[d.getDay()] + '요일</span>';
+    dateChips.appendChild(btn);
+  }
+  var dateBtns = Array.prototype.slice.call(dateChips.querySelectorAll('.chip'));
+  dateBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      dateBtns.forEach(function(x){ x.classList.toggle('on', x === b); });
+      state.date = { iso: b.dataset.date, label: b.dataset.label, day: Number(b.dataset.day) };
+      // Saturday: only before 15:00
+      var isSat = state.date.day === 6;
+      timeChips.forEach(function(t){
+        var late = isSat && t.dataset.time >= '14:00';
+        t.disabled = late;
+        if(late) t.classList.remove('on');
+      });
+      if(state.time && isSat && state.time >= '14:00') state.time = null;
+      renderSummary();
+    });
+  });
+
+  timeChips.forEach(function(t){
+    t.addEventListener('click', function(){
+      if(t.disabled) return;
+      timeChips.forEach(function(x){ x.classList.toggle('on', x === t); });
+      state.time = t.dataset.time; renderSummary();
+    });
+  });
+
+  // default: first date & first time
+  if(dateBtns[0]) dateBtns[0].click();
+  if(timeChips[0]) timeChips[0].click();
+
+  function renderSummary(){
+    var el = document.getElementById('bSummary');
+    if(state.prog && state.date && state.time){
+      el.innerHTML = '<span><b>' + state.prog + '</b></span><span><b>' + state.date.label + ' ' + state.time + '</b></span>';
+    } else {
+      el.innerHTML = '<span class="ph-text">프로그램 · 날짜 · 시간을 선택해 주세요</span>';
+    }
+  }
+  renderSummary();
+
+  var form = document.getElementById('bookingForm');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var ok = true;
+    var nameEl = document.getElementById('bName'), phoneEl = document.getElementById('bPhone');
+    [nameEl, phoneEl].forEach(function(el){
+      if(!el.value.trim()){ el.style.borderColor = '#7C9179'; ok = false; } else { el.style.borderColor = ''; }
+    });
+    if(!state.prog || !state.date || !state.time) ok = false;
+    if(!ok) return;
+    document.getElementById('bDoneSum').textContent = state.prog + ' · ' + state.date.label + ' ' + state.time + ' · ' + nameEl.value;
+    document.getElementById('bDone').style.display = 'block';
+    form.querySelector('button[type=submit]').disabled = true;
+    form.querySelector('button[type=submit]').style.opacity = '.45';
+    document.getElementById('bDone').scrollIntoView({behavior:'smooth', block:'nearest'});
+  });
+
+  // FAQ accordion
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(it){ it.classList.remove('open'); it.querySelector('.faq-q').setAttribute('aria-expanded','false'); });
+      if(!isOpen){ item.classList.add('open'); q.setAttribute('aria-expanded','true'); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

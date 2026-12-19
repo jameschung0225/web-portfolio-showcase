@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LOVELY — 웹사이트 제작 스튜디오 | 반응형 원페이지·랜딩페이지</title>
+<meta name="description" content="브랜드의 첫인상을 설계하는 웹 스튜디오. 반응형 원페이지·랜딩페이지·예약형 홈페이지를 기획부터 배포까지 3일 만에 제작합니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141310'/%3E%3Cpath d='M20 16v26h24' stroke='%23FF4D1F' stroke-width='6' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Medium.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-ExtraBold.ttf') format('truetype');font-weight:800;font-display:swap}
+:root{
+  --paper:#F2EFE8;
+  --paper-2:#E8E3D9;
+  --ink:#141310;
+  --muted:#6E6A61;
+  --line:rgba(20,19,16,.16);
+  --accent:#FF4D1F;
+  --pad:clamp(20px,4vw,64px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--accent);color:#fff}
+
+.wrap{max-width:1680px;margin:0 auto;padding:0 var(--pad)}
+.label{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.serif{font-family:'Gowun Batang',serif;font-weight:400;letter-spacing:-.02em}
+.italic{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+
+/* ---------- header ---------- */
+.site-head{position:fixed;inset:0 0 auto 0;z-index:60;height:72px;display:flex;align-items:center;background:rgba(242,239,232,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;width:100%}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:19px;letter-spacing:.01em}
+.logo sup{font-size:9px;font-weight:600;letter-spacing:0;transform:translateY(-2px)}
+.logo .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{display:flex;gap:34px;font-size:14px;font-weight:500}
+.nav a{position:relative;color:var(--ink)}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.head-cta{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);font-size:13px;font-weight:600;padding:11px 18px;border-radius:999px;transition:background .3s,transform .3s}
+.head-cta:hover{background:var(--accent);transform:translateY(-1px)}
+.head-cta span{font-size:12px}
+
+/* ---------- hero ---------- */
+.hero{padding:calc(72px + clamp(56px,9vh,110px)) 0 clamp(48px,6vw,84px)}
+.hero-top{display:flex;justify-content:space-between;gap:20px;padding-bottom:22px;border-bottom:1px solid var(--line);color:var(--muted)}
+.hero h1{font-weight:800;font-size:clamp(46px,8.4vw,136px);line-height:.98;letter-spacing:-.045em;margin-top:clamp(28px,4vw,52px)}
+.hero h1 .l2{display:block;font-family:'Gowun Batang',serif;font-weight:400;letter-spacing:-.03em;font-size:.96em}
+.hero h1 .star{display:inline-block;color:var(--accent);font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;letter-spacing:0;transform:translateY(-.04em);font-size:.9em}
+.hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:clamp(32px,5vw,64px);flex-wrap:wrap}
+.hero-copy{max-width:440px;font-size:clamp(15px,1.2vw,18px);line-height:1.72;color:#3B3831;word-break:keep-all}
+.hero-copy strong{font-weight:600;color:var(--ink)}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:-.01em;transition:transform .35s cubic-bezier(.16,1,.3,1),background .3s,color .3s,border-color .3s;border:1px solid transparent;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:var(--accent);transform:translateY(-2px)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px)}
+.btn-arrow{width:18px;height:18px;flex:none}
+
+/* ---------- ticker ---------- */
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:17px 0;display:flex}
+.ticker-track{display:flex;flex:none;gap:0;animation:tick 42s linear infinite;white-space:nowrap;will-change:transform}
+.ticker-track span{display:inline-flex;align-items:center;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#3B3831;padding-right:28px}
+.ticker-track span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-left:28px;flex:none}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---------- section base ---------- */
+section{position:relative}
+.sec-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.sec-head .label{color:var(--muted);display:block;margin-bottom:14px}
+.sec-head h2{font-size:clamp(30px,4.4vw,64px);line-height:1.06;letter-spacing:-.035em;font-weight:800}
+.sec-head h2 em{font-family:'Gowun Batang',serif;font-style:normal;font-weight:400}
+.sec-head p{max-width:300px;font-size:14px;line-height:1.7;color:var(--muted);text-align:right;word-break:keep-all}
+
+/* ---------- work ---------- */
+.work{padding:clamp(64px,8vw,120px) 0 clamp(72px,9vw,128px)}
+.projects{margin-top:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:clamp(64px,8vw,120px)}
+.project .p-top{display:flex;align-items:baseline;gap:18px;padding-bottom:16px;flex-wrap:wrap}
+.p-num{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--accent);min-width:30px}
+.p-name{font-size:clamp(22px,2.6vw,36px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.p-cat{font-size:12.5px;color:var(--muted);letter-spacing:.02em;margin-right:auto}
+.p-link{font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px;border-bottom:1px solid var(--ink);padding-bottom:2px;transition:color .3s,border-color .3s}
+.p-link:hover{color:var(--accent);border-color:var(--accent)}
+.live{display:block;position:relative;border:1px solid var(--line);background:var(--paper-2);border-radius:6px;overflow:hidden;transition:border-color .4s}
+.live:hover{border-color:rgba(20,19,16,.4)}
+.live-chrome{height:40px;display:flex;align-items:center;gap:7px;padding:0 16px;border-bottom:1px solid var(--line);background:#EDE9E1}
+.live-chrome i{width:8px;height:8px;border-radius:50%;border:1px solid rgba(20,19,16,.35);display:block}
+.live-url{margin-left:12px;font-size:11px;letter-spacing:.02em;color:var(--muted);background:rgba(20,19,16,.05);padding:4px 12px;border-radius:99px}
+.live-frame{position:relative;aspect-ratio:16/10;overflow:hidden;background:#DDD7CC}
+.live-frame iframe{position:absolute;top:0;left:0;width:1440px;height:900px;border:0;transform-origin:0 0;transform:scale(var(--s,.5));pointer-events:none;transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
+.live:hover .live-frame iframe{transform:scale(calc(var(--s,.5) * 1.018))}
+.live-hint{position:absolute;right:22px;bottom:22px;background:var(--ink);color:var(--paper);font-size:12.5px;font-weight:600;padding:11px 18px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s cubic-bezier(.16,1,.3,1);pointer-events:none}
+.live:hover .live-hint{opacity:1;transform:none}
+.p-meta{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 48px;padding-top:18px;align-items:start}
+.p-meta p{font-size:15px;line-height:1.72;color:#3B3831;max-width:520px;word-break:keep-all}
+.p-tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.p-tags li{font-size:11.5px;letter-spacing:.02em;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--muted)}
+.p-tone{font-family:'Gowun Batang',serif;font-size:16px;color:var(--muted)}
+
+/* ---------- process ---------- */
+.process{background:var(--ink);color:var(--paper);padding:clamp(64px,8vw,120px) 0;border-radius:0}
+.process .sec-head{border-color:rgba(242,239,232,.18)}
+.process .sec-head .label,.process .sec-head p{color:rgba(242,239,232,.56)}
+.process-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(40px,5vw,72px)}
+.process-title{position:sticky;top:110px;align-self:start}
+.process-title .big{font-family:'Gowun Batang',serif;font-size:clamp(34px,4.4vw,60px);line-height:1.18;letter-spacing:-.03em}
+.process-title .big span{color:var(--accent)}
+.process-title p{margin-top:24px;font-size:14px;line-height:1.75;color:rgba(242,239,232,.58);max-width:340px;word-break:keep-all}
+.steps li{display:grid;grid-template-columns:56px 1fr auto;gap:18px;padding:28px 0;border-top:1px solid rgba(242,239,232,.18);align-items:baseline;transition:padding-left .5s cubic-bezier(.16,1,.3,1)}
+.steps li:last-child{border-bottom:1px solid rgba(242,239,232,.18)}
+.steps li:hover{padding-left:10px}
+.steps .no{font-size:12px;letter-spacing:.1em;color:var(--accent);font-weight:600}
+.steps h3{font-size:clamp(19px,1.9vw,26px);font-weight:600;letter-spacing:-.02em;margin-bottom:6px}
+.steps p{font-size:13.5px;line-height:1.65;color:rgba(242,239,232,.56);word-break:keep-all;max-width:400px}
+.steps .day{font-size:12px;letter-spacing:.06em;color:rgba(242,239,232,.5);white-space:nowrap}
+
+/* ---------- pricing ---------- */
+.pricing{padding:clamp(64px,8vw,120px) 0}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(32px,4vw,56px)}
+.plan{border:1px solid var(--line);background:var(--paper);padding:30px 28px 28px;display:flex;flex-direction:column;border-radius:4px;transition:transform .5s cubic-bezier(.16,1,.3,1),border-color .3s}
+.plan:hover{transform:translateY(-4px);border-color:rgba(20,19,16,.4)}
+.plan-dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.plan-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.plan-name{font-size:12px;font-weight:600;letter-spacing:.14em}
+.plan-badge{font-size:10.5px;letter-spacing:.06em;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 9px}
+.plan h3{font-size:21px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.plan .price{font-size:clamp(30px,2.8vw,40px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.plan .price small{font-size:14px;font-weight:500;letter-spacing:0;margin-left:4px;opacity:.7}
+.plan .desc{font-size:13px;line-height:1.65;opacity:.62;margin:16px 0 22px;min-height:44px;word-break:keep-all}
+.plan ul{display:flex;flex-direction:column;gap:10px;border-top:1px solid currentColor;border-top-color:rgba(20,19,16,.14);padding-top:20px;margin-bottom:28px;font-size:13.5px}
+.plan-dark ul{border-top-color:rgba(242,239,232,.18)}
+.plan li{display:flex;gap:10px;align-items:flex-start;line-height:1.5}
+.plan li::before{content:"";flex:none;width:12px;height:1px;background:currentColor;margin-top:10px;opacity:.5}
+.plan .btn{margin-top:auto;width:100%}
+.plan-dark .btn-line{border-color:rgba(242,239,232,.4);color:var(--paper)}
+.plan-dark .btn-line:hover{background:var(--paper);color:var(--ink)}
+.plan-note{margin-top:22px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ---------- contact ---------- */
+.contact{background:var(--ink);color:var(--paper);padding:clamp(64px,8vw,120px) 0 clamp(56px,6vw,88px);border-radius:0}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,6vw,100px);align-items:start}
+.contact .label{color:rgba(242,239,232,.55);display:block;margin-bottom:22px}
+.contact h2{font-size:clamp(36px,5.4vw,80px);line-height:1.04;letter-spacing:-.04em;font-weight:800}
+.contact h2 em{font-family:'Gowun Batang',serif;font-style:normal;font-weight:400;color:var(--accent)}
+.contact-copy{margin-top:26px;font-size:15px;line-height:1.75;color:rgba(242,239,232,.66);max-width:420px;word-break:keep-all}
+.contact-meta{margin-top:40px;display:flex;flex-direction:column;gap:0}
+.contact-meta li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid rgba(242,239,232,.16);font-size:13px}
+.contact-meta li:last-child{border-bottom:1px solid rgba(242,239,232,.16)}
+.contact-meta span:first-child{color:rgba(242,239,232,.5)}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form .full{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label{font-size:11.5px;letter-spacing:.08em;color:rgba(242,239,232,.55);font-weight:600}
+.field input,.field select,.field textarea{background:transparent;border:1px solid rgba(242,239,232,.24);border-radius:3px;padding:14px 14px;font-size:14px;color:var(--paper);outline:none;transition:border-color .3s;appearance:none;width:100%}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23F2EFE8' fill='none' stroke-width='1.4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+.field select option{color:#141310}
+.field textarea{resize:vertical;min-height:110px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}
+.field input::placeholder,.field textarea::placeholder{color:rgba(242,239,232,.34)}
+.form .btn{grid-column:1/-1;margin-top:8px;background:var(--accent);color:#fff;padding:17px 26px}
+.form .btn:hover{background:var(--paper);color:var(--ink)}
+.form-note{grid-column:1/-1;font-size:11.5px;color:rgba(242,239,232,.45);line-height:1.6}
+.form-done{grid-column:1/-1;border:1px solid var(--accent);padding:22px;font-size:14px;line-height:1.7;display:none}
+.form-done strong{display:block;font-size:16px;margin-bottom:4px}
+
+/* ---------- footer ---------- */
+footer{padding:36px 0 30px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.foot-logo{font-weight:800;font-size:16px;color:var(--ink);letter-spacing:.01em}
+.foot nav{display:flex;gap:22px}
+.foot a:hover{color:var(--ink)}
+.foot-note{width:100%;font-size:11px;color:#918C82;line-height:1.6;border-top:1px solid var(--line);padding-top:18px;margin-top:6px}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.ticker-track{animation:none}}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .nav{display:none}
+  .sec-head{grid-template-columns:1fr}
+  .sec-head p{text-align:left}
+  .p-meta{grid-template-columns:1fr}
+  .p-tags{justify-content:flex-start}
+  .process-grid{grid-template-columns:1fr}
+  .process-title{position:static}
+  .plans{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .site-head{height:62px}
+  .hero h1{font-size:clamp(40px,12vw,64px)}
+  .hero-top .hide-sm{display:none}
+  .hero-bottom{flex-direction:column;align-items:flex-start}
+  .p-top{gap:8px 14px}
+  .p-cat{width:100%;order:4;margin-right:0}
+  .p-link{margin-left:auto}
+  .live-chrome{height:32px;padding:0 12px}
+  .live-url{font-size:10px;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .live-hint{display:none}
+  .step li, .steps li{grid-template-columns:40px 1fr;}
+  .steps .day{display:none}
+  .form{grid-template-columns:1fr}
+  .contact-meta li{font-size:12.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a href="#" class="logo"><span class="dot"></span>LOVELY<sup>®</sup></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#work">작업물</a>
+      <a href="#process">제작 과정</a>
+      <a href="#pricing">가격</a>
+      <a href="#contact">문의</a>
+    </nav>
+    <a href="#contact" class="head-cta">프로젝트 문의 <span>↗</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top reveal">
+        <span class="label">Web Design Studio — Seoul</span>
+        <span class="label hide-sm">원페이지 · 랜딩페이지 · 예약형 홈페이지</span>
+        <span class="label">© 2026</span>
+      </div>
+      <h1 class="reveal" style="--d:80ms">
+        브랜드의 첫인상을,
+        <span class="l2">가장 <span class="star">lovely</span>하게<span style="color:var(--accent)">.</span></span>
+      </h1>
+      <div class="hero-bottom">
+        <p class="hero-copy reveal" style="--d:160ms">
+          예쁜 템플릿을 채워 넣는 대신, <strong>업종과 브랜드의 결</strong>에 맞춰
+          기획·카피·디자인·개발을 한 팀처럼 진행합니다. 상담부터 배포까지 평균 <strong>3일</strong>.
+        </p>
+        <div class="hero-actions reveal" style="--d:240ms">
+          <a href="#work" class="btn btn-dark">작업물 보기
+            <svg class="btn-arrow" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M4.5 11.5L10 17l5.5-5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#pricing" class="btn btn-line">제작 안내</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Landing Page</span><span>Brand Site</span><span>Reservation</span><span>Responsive</span><span>Copywriting</span><span>SEO Ready</span><span>Motion</span><span>3-Day Delivery</span>
+      <span>Landing Page</span><span>Brand Site</span><span>Reservation</span><span>Responsive</span><span>Copywriting</span><span>SEO Ready</span><span>Motion</span><span>3-Day Delivery</span>
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="label">Selected Work — 01</span>
+          <h2>세 가지 업종, <em>세 가지 인상.</em></h2>
+        </div>
+        <p>모두 실제로 동작하는 라이브 데모입니다. 아래 미리보기를 누르면 새 창에서 전체 화면으로 확인하실 수 있습니다.</p>
+      </div>
+
+      <div class="projects">
+        <!-- 01 CAFE -->
+        <article class="project reveal">
+          <div class="p-top">
+            <span class="p-num">01</span>
+            <h3 class="p-name">온도 로스터리</h3>
+            <span class="p-cat">F&amp;B · 카페 / 브랜드 사이트</span>
+            <a class="p-link" href="/cafe/" target="_blank" rel="noopener">라이브 데모 ↗</a>
+          </div>
+          <a class="live" href="/cafe/" target="_blank" rel="noopener" aria-label="온도 로스터리 라이브 데모 열기">
+            <div class="live-chrome"><i></i><i></i><i></i><span class="live-url">lovely-web-studio.netlify.app/cafe</span></div>
+            <div class="live-frame"><iframe src="/cafe/" title="온도 로스터리 데모 미리보기" loading="lazy" tabindex="-1"></iframe></div>
+            <span class="live-hint">데모 열기 ↗</span>
+          </a>
+          <div class="p-meta">
+            <p>성수동 소규모 로스터리의 조용한 분위기를 에디토리얼 레이아웃으로 담았습니다. 세리프 타이포그래피와 아이보리·에스프레소 톤, 스크롤에 따라 자연스럽게 나타나는 메뉴·공간·예약 섹션으로 브랜드의 온도를 그대로 전합니다.</p>
+            <ul class="p-tags">
+              <li>Editorial Layout</li><li>Menu Tabs</li><li>Reservation Form</li><li>Map &amp; Visit</li><li>Mobile First</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 02 B2B -->
+        <article class="project reveal">
+          <div class="p-top">
+            <span class="p-num">02</span>
+            <h3 class="p-name">Pulse — 구독 매출 인텔리전스</h3>
+            <span class="p-cat">B2B SaaS · 스타트업 / 랜딩페이지</span>
+            <a class="p-link" href="/b2b/" target="_blank" rel="noopener">라이브 데모 ↗</a>
+          </div>
+          <a class="live" href="/b2b/" target="_blank" rel="noopener" aria-label="Pulse B2B 랜딩페이지 라이브 데모 열기">
+            <div class="live-chrome"><i></i><i></i><i></i><span class="live-url">lovely-web-studio.netlify.app/b2b</span></div>
+            <div class="live-frame"><iframe src="/b2b/" title="Pulse 랜딩페이지 데모 미리보기" loading="lazy" tabindex="-1"></iframe></div>
+            <span class="live-hint">데모 열기 ↗</span>
+          </a>
+          <div class="p-meta">
+            <p>정갈한 그리드와 선명한 대비, 실제 제품 화면처럼 만든 대시보드 프리뷰가 핵심입니다. 월간·연간 전환이 되는 요금제, 고객 후기, 도입 문의 폼까지 — SaaS 랜딩페이지에 필요한 설득의 흐름을 한 페이지에 담았습니다.</p>
+            <ul class="p-tags">
+              <li>Dashboard Preview</li><li>Pricing Toggle</li><li>Testimonials</li><li>FAQ Accordion</li><li>Lead Form</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 03 CLINIC -->
+        <article class="project reveal">
+          <div class="p-top">
+            <span class="p-num">03</span>
+            <h3 class="p-name">세린 필라테스 &amp; 재활</h3>
+            <span class="p-cat">클리닉 · 전문직 / 예약형 홈페이지</span>
+            <a class="p-link" href="/clinic/" target="_blank" rel="noopener">라이브 데모 ↗</a>
+          </div>
+          <a class="live" href="/clinic/" target="_blank" rel="noopener" aria-label="세린 필라테스 라이브 데모 열기">
+            <div class="live-chrome"><i></i><i></i><i></i><span class="live-url">lovely-web-studio.netlify.app/clinic</span></div>
+            <div class="live-frame"><iframe src="/clinic/" title="세린 필라테스 데모 미리보기" loading="lazy" tabindex="-1"></iframe></div>
+            <span class="live-hint">데모 열기 ↗</span>
+          </a>
+          <div class="p-meta">
+            <p>미색·네이비·세이지의 차분한 팔레트로 신뢰감을 만들고, 원장 프로필과 프로그램 안내를 차분히 쌓아 올렸습니다. 날짜와 시간을 고르는 상담 예약 위젯은 클릭 몇 번으로 예약 요청까지 이어집니다.</p>
+            <ul class="p-tags">
+              <li>Program Accordion</li><li>Doctor Profile</li><li>Booking Widget</li><li>Trust Metrics</li><li>Map &amp; Hours</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="label">How We Work — 02</span>
+          <h2>기획부터 배포까지, <em>3일.</em></h2>
+        </div>
+        <p>빠르지만 대충 하지 않습니다. 단계마다 확인을 받고 다음 단계로 넘어갑니다.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-title reveal">
+          <div class="big">복잡한 계약서도,<br>긴 회의도 없이<br><span>필요한 것만</span> 정확히.</div>
+          <p>상담은 카카오톡이나 크몽 메시지로 편하게 진행됩니다. 필요한 자료는 체크리스트로 정리해 드립니다.</p>
+        </div>
+        <ol class="steps">
+          <li class="reveal">
+            <span class="no">01</span>
+            <div><h3>상담 · 방향 정리</h3><p>업종, 목표, 원하는 분위기와 참고 사이트를 확인하고 페이지 구조와 카피 방향을 잡습니다.</p></div>
+            <span class="day">DAY 1</span>
+          </li>
+          <li class="reveal" style="--d:80ms">
+            <span class="no">02</span>
+            <div><h3>기획 · 카피라이팅</h3><p>첫 화면부터 문의 버튼까지 고객의 시선을 따라 섹션을 구성하고, 읽히는 문구를 직접 씁니다.</p></div>
+            <span class="day">DAY 1–2</span>
+          </li>
+          <li class="reveal" style="--d:160ms">
+            <span class="no">03</span>
+            <div><h3>디자인 · 반응형 개발</h3><p>모바일과 PC를 동시에 설계합니다. 스크롤 인터랙션, 폼, SEO 기본 세팅까지 코드로 직접 구현합니다.</p></div>
+            <span class="day">DAY 2–3</span>
+          </li>
+          <li class="reveal" style="--d:240ms">
+            <span class="no">04</span>
+            <div><h3>배포 · 인수 · 수정</h3><p>무료 도메인 또는 보유 도메인에 연결해 배포하고, 수정 요청을 반영한 뒤 사용법을 안내해 드립니다.</p></div>
+            <span class="day">DAY 3</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="label">Pricing — 03</span>
+          <h2>필요한 만큼만, <em>투명하게.</em></h2>
+        </div>
+        <p>모든 금액은 부가세 포함입니다. 원하시는 구성에 맞춰 조정해 드릴 수 있어요.</p>
+      </div>
+      <div class="plans">
+        <div class="plan reveal">
+          <div class="plan-top"><span class="plan-name">STANDARD</span></div>
+          <h3>원페이지 랜딩</h3>
+          <div class="price">150,000<small>원</small></div>
+          <p class="desc">빠르게 첫 홈페이지가 필요한 분께. 한 페이지에 핵심을 담습니다.</p>
+          <ul>
+            <li>원페이지 랜딩 1종 (최대 5개 섹션)</li>
+            <li>모바일·PC 완벽 반응형</li>
+            <li>기본 카피라이팅 · 이미지 매칭</li>
+            <li>문의 버튼 · 연락처 영역</li>
+            <li>무료 도메인(Netlify) 배포</li>
+            <li>수정 1회</li>
+          </ul>
+          <a href="#contact" class="btn btn-line">상담 신청하기</a>
+        </div>
+        <div class="plan plan-dark reveal" style="--d:100ms">
+          <div class="plan-top"><span class="plan-name">DELUXE</span><span class="plan-badge">가장 인기</span></div>
+          <h3>반응형 홈페이지 + 문의폼</h3>
+          <div class="price">250,000<small>원</small></div>
+          <p class="desc">실제로 문의를 받아야 하는 매장·스타트업·전문직에 딱 맞는 구성.</p>
+          <ul>
+            <li>STANDARD 전체 포함</li>
+            <li>최대 8개 섹션 · 스크롤 애니메이션</li>
+            <li>문의·예약 폼 (이메일 수신 연동)</li>
+            <li>SEO 메타 · 공유 카드(OG) 세팅</li>
+            <li>지도 · 오시는 길 · FAQ 구성</li>
+            <li>수정 2회</li>
+          </ul>
+          <a href="#contact" class="btn btn-line">상담 신청하기</a>
+        </div>
+        <div class="plan reveal" style="--d:200ms">
+          <div class="plan-top"><span class="plan-name">PREMIUM</span></div>
+          <h3>다중 섹션 · 도메인 풀세팅</h3>
+          <div class="price">390,000<small>원</small></div>
+          <p class="desc">브랜드 이미지가 중요한 분께. 더 많은 섹션과 디테일, 운영까지 챙깁니다.</p>
+          <ul>
+            <li>DELUXE 전체 포함</li>
+            <li>최대 12개 섹션 · 페이지 확장</li>
+            <li>보유 도메인 · 호스팅 세팅</li>
+            <li>예약·상담 위젯 커스터마이징</li>
+            <li>방문자 분석(GA4) 기본 세팅</li>
+            <li>수정 3회 + 배포 후 2주 케어</li>
+          </ul>
+          <a href="#contact" class="btn btn-line">상담 신청하기</a>
+        </div>
+      </div>
+      <div class="plan-note reveal">
+        <span>· 평균 제작 기간 3일 (자료 전달 후 기준)</span>
+        <span>· 원하시는 구성을 조합한 맞춤 견적도 가능합니다</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="reveal">
+          <span class="label">Start a Project — 04</span>
+          <h2>당신의 브랜드도<br><em>lovely</em>해질 차례.</h2>
+          <p class="contact-copy">간단한 내용만 남겨 주시면 24시간 안에 연락드립니다. 어떤 업종이든, 준비된 자료가 없어도 괜찮아요.</p>
+          <ul class="contact-meta">
+            <li><span>작업 기간</span><span>평균 3일 — 최대 5일</span></li>
+            <li><span>진행 방식</span><span>크몽 · 숨고 · 직거래 모두 가능</span></li>
+            <li><span>응답 시간</span><span>24시간 이내</span></li>
+          </ul>
+        </div>
+        <form class="form reveal" id="contactForm" novalidate style="--d:120ms">
+          <div class="field"><label for="cfName">성함 / 담당자</label><input id="cfName" name="name" type="text" placeholder="홍길동" required></div>
+          <div class="field"><label for="cfKind">업종</label>
+            <select id="cfKind" name="kind">
+              <option>카페 · 음식점 · F&amp;B</option>
+              <option>스타트업 · B2B · 컨설팅</option>
+              <option>병원 · 필라테스 · 전문직</option>
+              <option>브랜드 · 쇼핑몰 · 기타</option>
+            </select>
+          </div>
+          <div class="field full"><label for="cfContact">연락처 (이메일 또는 카카오톡 ID)</label><input id="cfContact" name="contact" type="text" placeholder="hello@brand.com" required></div>
+          <div class="field full"><label for="cfMsg">어떤 홈페이지를 만들고 싶으신가요?</label><textarea id="cfMsg" name="message" placeholder="예: 성수동 카페 소개 사이트, 메뉴와 예약 기능이 필요해요."></textarea></div>
+          <button type="submit" class="btn">프로젝트 문의 보내기 <span>↗</span></button>
+          <p class="form-note">본 사이트는 포트폴리오 데모입니다. 실제 문의는 크몽·숨고의 ‘러블리 웹 스튜디오’로 보내 주세요.</p>
+          <div class="form-done" id="contactDone" role="status">
+            <strong>문의가 접수되었습니다. (데모)</strong>
+            남겨 주신 내용을 확인한 뒤 24시간 안에 연락드릴게요.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span class="foot-logo">LOVELY®</span>
+      <nav aria-label="푸터 메뉴">
+        <a href="/cafe/" target="_blank" rel="noopener">온도 로스터리</a>
+        <a href="/b2b/" target="_blank" rel="noopener">Pulse</a>
+        <a href="/clinic/" target="_blank" rel="noopener">세린 필라테스</a>
+      </nav>
+      <span>© 2026 Lovely Web Studio. All rights reserved.</span>
+    </div>
+    <p class="foot-note">LOVELY는 반응형 원페이지 · 랜딩페이지 제작 서비스입니다. 이 사이트의 브랜드(온도 로스터리, Pulse, 세린 필라테스)와 이미지는 포트폴리오 시연을 위해 만든 가상의 사례입니다.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // scroll reveal
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  // live previews: scale 1440px iframes to frame width
+  function fitLive(){
+    document.querySelectorAll('.live-frame').forEach(function(f){
+      f.style.setProperty('--s', (f.clientWidth / 1440).toFixed(4));
+    });
+  }
+  window.addEventListener('resize', fitLive);
+  window.addEventListener('load', fitLive);
+  fitLive();
+
+  // contact form (demo)
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = form.querySelector('#cfName'), contact = form.querySelector('#cfContact');
+    var ok = true;
+    [name, contact].forEach(function(el){
+      if(!el.value.trim()){ el.style.borderColor = '#FF4D1F'; ok = false; }
+      else { el.style.borderColor = ''; }
+    });
+    if(!ok) return;
+    document.getElementById('contactDone').style.display = 'block';
+    form.querySelector('button[type=submit]').disabled = true;
+    form.querySelector('button[type=submit]').style.opacity = '.45';
+  });
+})();
+</script>
+</body>
+</html>
