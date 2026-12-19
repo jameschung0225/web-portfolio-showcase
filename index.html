@@ -26,6 +26,8 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.embedded{scrollbar-width:none}
+html.embedded::-webkit-scrollbar{display:none}
 body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 ul{list-style:none}
@@ -57,9 +59,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .hero-top{display:flex;justify-content:space-between;gap:20px;padding-bottom:22px;border-bottom:1px solid var(--line);color:var(--muted)}
 .hero h1{font-weight:800;font-size:clamp(46px,8.4vw,136px);line-height:.98;letter-spacing:-.045em;margin-top:clamp(28px,4vw,52px)}
 .hero h1 .l2{display:block;font-family:'Gowun Batang',serif;font-weight:400;letter-spacing:-.03em;font-size:.96em}
-.hero h1 .star{display:inline-block;color:var(--accent);font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;letter-spacing:0;transform:translateY(-.04em);font-size:.9em}
+.hero h1 .star{display:inline-block;color:var(--accent);font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;letter-spacing:0;transform:translateY(-.04em);font-size:.9em;margin-right:.08em}
 .hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:clamp(32px,5vw,64px);flex-wrap:wrap}
-.hero-copy{max-width:440px;font-size:clamp(15px,1.2vw,18px);line-height:1.72;color:#3B3831;word-break:keep-all}
+.hero-copy{max-width:520px;font-size:clamp(15px,1.2vw,18px);line-height:1.72;color:#3B3831;word-break:keep-all}
 .hero-copy strong{font-weight:600;color:var(--ink)}
 .hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-size:14px;font-weight:600;letter-spacing:-.01em;transition:transform .35s cubic-bezier(.16,1,.3,1),background .3s,color .3s,border-color .3s;border:1px solid transparent;cursor:pointer}
@@ -248,8 +250,8 @@ footer{padding:36px 0 30px}
       </h1>
       <div class="hero-bottom">
         <p class="hero-copy reveal" style="--d:160ms">
-          예쁜 템플릿을 채워 넣는 대신, <strong>업종과 브랜드의 결</strong>에 맞춰
-          기획·카피·디자인·개발을 한 팀처럼 진행합니다. 상담부터 배포까지 평균 <strong>3일</strong>.
+          예쁜 템플릿에 내용만 채우는 대신, <strong>업종과 브랜드의 결</strong>에 맞춰
+          기획·카피·디자인·개발을 한 팀처럼 합니다. 상담부터 배포까지 평균 <strong>3일</strong>.
         </p>
         <div class="hero-actions reveal" style="--d:240ms">
           <a href="#work" class="btn btn-dark">작업물 보기
@@ -507,13 +509,20 @@ footer{padding:36px 0 30px}
 
 <script>
 (function(){
-  // scroll reveal
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  // scroll reveal (embedded previews show final state immediately)
+  var EMBED = window.self !== window.top;
+  if(EMBED){ document.documentElement.classList.add('embedded'); }
+  var revealEls = document.querySelectorAll('.reveal');
+  if(EMBED){
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:.1, rootMargin:'0px 0px -6% 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
 
   // live previews: scale 1440px iframes to frame width
   function fitLive(){

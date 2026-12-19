@@ -39,6 +39,8 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.embedded{scrollbar-width:none}
+html.embedded::-webkit-scrollbar{display:none}
 body{font-family:'Pretendard','Instrument Sans',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;letter-spacing:-.015em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 ul,ol{list-style:none}
@@ -655,7 +657,7 @@ footer{padding:56px 0 32px;border-top:1px solid var(--line)}
             </ul>
             <a href="#contact" class="f-link">대시보드 둘러보기 →</a>
           </div>
-          <div class="f-visual reveal-img reveal" style="--d:100ms">
+          <div class="f-visual reveal" style="--d:100ms">
             <div class="ui-card">
               <div class="ui-top"><span class="t">월간 반복 매출</span><span class="c">최근 12개월</span></div>
               <div class="ui-kpis">
@@ -973,11 +975,18 @@ footer{padding:56px 0 32px;border-top:1px solid var(--line)}
   var onScroll = function(){ head.classList.toggle('scrolled', window.scrollY > 6); };
   window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
 
-  // reveal
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, {threshold:.08, rootMargin:'0px 0px -6% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  // reveal (embedded previews show final state immediately)
+  var EMBED = window.self !== window.top;
+  if(EMBED){ document.documentElement.classList.add('embedded'); }
+  var revealEls = document.querySelectorAll('.reveal');
+  if(EMBED){
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.08, rootMargin:'0px 0px -6% 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
 
   // hero email form (demo)
   var heroForm = document.getElementById('heroForm');
