@@ -56,6 +56,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .announce b{color:#fff;font-weight:600}
 .announce i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#5B79FF;margin-right:8px;vertical-align:1px}
 .announce a{margin-left:6px;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+.m-br{display:none}
 
 /* ---------- header ---------- */
 .site-head{position:sticky;top:0;z-index:60;height:66px;display:flex;align-items:center;background:rgba(255,255,255,.86);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid transparent;transition:border-color .3s}
@@ -173,8 +174,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .float-card .ic{width:32px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;flex:none}
 .float-card b{display:block;font-size:12.5px;font-weight:600;line-height:1.3}
 .float-card span{font-size:11px;color:var(--muted);font-family:var(--en);font-variant-numeric:tabular-nums}
-.fc-1{left:-26px;top:88px;animation:float1 7s ease-in-out infinite}
-.fc-2{right:-22px;bottom:74px;animation:float2 8s ease-in-out infinite}
+.fc-1{right:52px;top:-24px;animation:float1 7s ease-in-out infinite}
+.fc-2{right:36px;bottom:-24px;animation:float2 8s ease-in-out infinite}
 .fc-1 .ic{background:var(--green-soft);color:var(--green)}
 .fc-2 .ic{background:var(--amber-soft);color:var(--amber)}
 @keyframes float1{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
@@ -389,8 +390,8 @@ footer{padding:56px 0 32px;border-top:1px solid var(--line)}
 
 /* ---------- responsive ---------- */
 @media (max-width:1180px){
-  .fc-1{left:8px;top:70px}
-  .fc-2{right:8px;bottom:60px}
+  .fc-1{right:18px;top:-22px}
+  .fc-2{right:16px;bottom:-22px}
 }
 @media (max-width:1024px){
   .nav{display:none}
@@ -407,6 +408,8 @@ footer{padding:56px 0 32px;border-top:1px solid var(--line)}
   .foot-brand{grid-column:1/-1}
 }
 @media (max-width:760px){
+  .m-br{display:inline}
+  .an-long{display:none}
   .kpis{grid-template-columns:1fr 1fr}
   .band-grid{grid-template-columns:1fr;gap:26px}
   .band-item{border-left:0;padding:0;border-top:1px solid rgba(255,255,255,.14);padding-top:22px}
@@ -446,7 +449,7 @@ footer{padding:56px 0 32px;border-top:1px solid var(--line)}
 <body>
 
 <div class="announce">
-  <i></i><b>Pulse 2.0</b> — 이탈 예측 <b>Churn Signal</b>이 정식 출시되었습니다.
+  <i></i><b>Pulse 2.0</b> — 이탈 예측 <b>Churn Signal</b><span class="an-long">이 정식 출시되었습니다.</span>
   <a href="#features">새 기능 보기 →</a>
 </div>
 
@@ -475,7 +478,7 @@ footer{padding:56px 0 32px;border-top:1px solid var(--line)}
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="pill reveal"><span class="dot"></span>구독 비즈니스를 위한 <b>Revenue OS</b></div>
-      <h1 class="reveal" style="--d:80ms">구독 매출이 보이는 순간,<br><span class="blue">결정이 빨라집니다.</span></h1>
+      <h1 class="reveal" style="--d:80ms">구독 매출이<br class="m-br"> 보이는 순간,<br><span class="blue">결정이 빨라집니다.</span></h1>
       <p class="hero-sub reveal" style="--d:160ms">
         MRR부터 이탈 징후까지, 흩어져 있던 구독 지표를 한 화면에 모았습니다.
         매달 엑셀과 씨름하던 시간을 없애고, 숫자가 말하는 것에 집중하세요.
@@ -846,7 +849,7 @@ footer{padding:56px 0 32px;border-top:1px solid var(--line)}
         <div class="plan reveal" style="--d:200ms">
           <div class="plan-top"><span class="plan-name">Enterprise</span></div>
           <h3>규모가 큰 조직</h3>
-          <div class="price-row"><span class="cur">₩</span><span class="amount" data-m="맞춤" data-a="맞춤" style="font-size:32px">맞춤 견적</span></div>
+          <div class="price-row"><span class="amount" data-m="맞춤 견적" data-a="맞춤 견적" style="font-size:32px">맞춤 견적</span></div>
           <div class="bill-note" data-m="팀 규모와 요구사항에 맞춰 설계" data-a="팀 규모와 요구사항에 맞춰 설계">팀 규모와 요구사항에 맞춰 설계</div>
           <p class="plan-desc">보안 검토와 맞춤 연동이 필요한 조직을 위한 전담 플랜입니다.</p>
           <ul>
