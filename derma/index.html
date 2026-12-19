@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>루멘 피부과 · 레이저 클리닉 — 압구정 피부과 전문의 진료</title>
+<meta name="description" content="피부의 결을 정밀하게 봅니다. 압구정 루멘 피부과 — 3D 피부 진단과 피부과 전문의 대면 진료, 피코초·프락셔널·HIFU 장비, 비급여 안내와 상담 예약.">
+<meta property="og:title" content="루멘 피부과 · 레이저 클리닉 — 피부의 결을, 정밀하게 봅니다.">
+<meta property="og:description" content="3D 피부 진단과 피부과 전문의 대면 진료. 진단이 먼저인 피부과, 루멘.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E1915'/%3E%3Cpath d='M20 16v32M20 16h12c7 0 11 4 11 10s-4 10-11 10h-12M32 36l12 12' stroke='%23D79A7E' stroke-width='4.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Medium.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'Pretendard';src:url('/assets/fonts/Pretendard-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+:root{
+  --bg:#F5F0E9;
+  --bg-2:#ECE4D9;
+  --paper:#FDFBF7;
+  --ink:#211B16;
+  --body:#5A5047;
+  --muted:#8D8277;
+  --rose:#B26B53;
+  --rose-deep:#8E4E3A;
+  --rose-soft:#F0E2DA;
+  --sand:#F1E9DF;
+  --dark:#1E1915;
+  --dark-2:#27201A;
+  --line:rgba(33,27,22,.14);
+  --line-soft:rgba(33,27,22,.08);
+  --pad:clamp(20px,5vw,72px);
+  --serif-kr:'Noto Serif KR',serif;
+  --serif-en:'Fraunces',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.embedded{scrollbar-width:none}
+html.embedded::-webkit-scrollbar{display:none}
+body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;letter-spacing:-.015em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--rose-deep);color:#fff}
+.wrap{max-width:1520px;margin:0 auto;padding:0 var(--pad)}
+.serif{font-family:var(--serif-kr);font-weight:400}
+.fr{font-family:var(--serif-en);font-weight:400}
+
+/* ---------- topbar / header ---------- */
+.topbar{background:var(--dark);color:#B8ADA1;font-size:11.5px;letter-spacing:.04em;padding:9px 0}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px}
+.topbar b{color:#F3EEE6;font-weight:500}
+.site-head{position:sticky;top:0;z-index:50;height:78px;display:flex;align-items:center;background:rgba(245,240,233,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .4s,background .4s}
+.site-head.scrolled{border-color:var(--line);background:rgba(245,240,233,.96)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;width:100%}
+.brand{display:flex;align-items:baseline;gap:10px}
+.brand .word{font-family:var(--serif-en);font-weight:500;font-size:27px;letter-spacing:.16em;line-height:1}
+.brand small{font-size:9.5px;letter-spacing:.24em;color:var(--muted);font-weight:600}
+.nav{display:flex;gap:28px;font-size:13.5px;font-weight:500;color:var(--body)}
+.nav a{position:relative;padding:4px 0;transition:color .25s}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--rose-deep);transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.nav a:hover{color:var(--ink)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.head-reserve{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#F7F2EA;font-size:13px;font-weight:600;padding:12px 22px;border-radius:999px;transition:background .3s,transform .3s}
+.head-reserve:hover{background:var(--rose-deep);transform:translateY(-1px)}
+
+/* ---------- hero ---------- */
+.hero{padding:clamp(28px,3.8vw,52px) 0 clamp(34px,4.6vw,60px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(28px,5vw,84px);align-items:center}
+.hero-eyebrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(18px,2.6vw,30px)}
+.hero-eyebrow .demo-pill{border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:9.5px;letter-spacing:.12em;color:var(--rose-deep);background:rgba(178,107,83,.07)}
+.hero h1{font-family:var(--serif-kr);font-weight:400;font-size:clamp(40px,5.2vw,78px);line-height:1.22;letter-spacing:-.045em;word-break:keep-all}
+.hero h1 em{font-style:normal;color:var(--rose-deep)}
+.hero h1 .h1-en{display:block;font-family:var(--serif-en);font-style:italic;font-weight:300;font-size:.3em;letter-spacing:.01em;color:var(--muted);margin-top:.7em;line-height:1.3}
+.hero-lead{margin-top:clamp(18px,2.4vw,28px);max-width:470px;font-size:clamp(14.5px,1.1vw,16.5px);line-height:1.9;color:var(--body);word-break:keep-all}
+.hero-actions{display:flex;align-items:center;gap:12px;margin-top:clamp(24px,3vw,36px);flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:13.5px;font-weight:600;padding:15px 26px;border-radius:999px;background:var(--ink);color:#F7F2EA;border:1px solid var(--ink);cursor:pointer;transition:background .3s,border-color .3s,color .3s,transform .3s cubic-bezier(.16,1,.3,1)}
+.btn:hover{background:var(--rose-deep);border-color:var(--rose-deep);transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-line:hover{background:var(--ink);color:#F7F2EA;border-color:var(--ink)}
+.hero-meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;font-size:12px;color:var(--muted)}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta i{width:5px;height:5px;border-radius:50%;background:var(--rose);display:block}
+.hero-figure{position:relative;padding-left:30px;padding-bottom:30px}
+.hero-main{position:relative;overflow:hidden;border-radius:2px;aspect-ratio:4/5;max-height:min(66vh,580px);width:100%;background:var(--bg-2)}
+.hero-main img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.8s cubic-bezier(.16,1,.3,1)}
+.hero-main:hover img{transform:scale(1)}
+.hero-inset{position:absolute;left:0;bottom:0;width:36%;max-width:196px;background:var(--bg);padding:8px}
+.hero-inset .ph{overflow:hidden;border-radius:2px;aspect-ratio:4/5}
+.hero-inset img{width:100%;height:100%;object-fit:cover}
+.hero-note{position:absolute;right:-8px;top:44px;background:var(--paper);border:1px solid var(--line);padding:16px 18px;max-width:238px;box-shadow:0 22px 44px -32px rgba(33,27,22,.5)}
+.hero-note .n{font-family:var(--serif-en);font-size:15px;color:var(--rose-deep);letter-spacing:.06em;display:block;margin-bottom:6px}
+.hero-note p{font-size:11.5px;line-height:1.65;color:var(--body);word-break:keep-all}
+.hero-note b{display:block;font-size:12.5px;font-weight:600;color:var(--ink);margin-bottom:2px}
+.hero-cap{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:10.5px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;padding-left:30px}
+
+/* ---------- trust bar ---------- */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(22px,2.8vw,34px) 0;background:var(--paper)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-item{padding:4px clamp(14px,2.4vw,36px);border-left:1px solid var(--line)}
+.trust-item:first-child{border-left:0;padding-left:0}
+.trust-item .n{font-family:var(--serif-en);font-size:clamp(30px,3.4vw,44px);font-weight:400;line-height:1;color:var(--ink);letter-spacing:-.01em}
+.trust-item .n small{font-family:'Pretendard';font-size:12px;font-weight:500;color:var(--muted);margin-left:4px;letter-spacing:0}
+.trust-item p{font-size:12.5px;color:var(--body);margin-top:9px;line-height:1.5}
+
+/* ---------- section base ---------- */
+section{position:relative;scroll-margin-top:92px}
+.sec{padding:clamp(64px,8vw,112px) 0}
+.sec-label{display:flex;align-items:center;gap:12px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:clamp(18px,2.4vw,30px)}
+.sec-label::before{content:"";width:26px;height:1px;background:var(--rose)}
+.sec-top{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:22px clamp(28px,4.5vw,64px);align-items:end;margin-bottom:clamp(28px,3.6vw,48px)}
+.sec-h2{font-family:var(--serif-kr);font-weight:400;font-size:clamp(28px,3.8vw,52px);line-height:1.28;letter-spacing:-.04em;word-break:keep-all}
+.sec-h2 em{font-style:normal;color:var(--rose-deep)}
+.sec-h2 .en{display:block;font-family:var(--serif-en);font-style:italic;font-weight:300;font-size:.36em;letter-spacing:.01em;color:var(--muted);margin-top:.5em;line-height:1.3}
+.sec-lead{font-size:14.5px;line-height:1.85;color:var(--body);max-width:400px;justify-self:end;word-break:keep-all}
+
+/* ---------- treatments ---------- */
+.treat-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4.5vw,72px);align-items:start}
+.t-tabs{border-top:1px solid var(--line)}
+.t-tab{width:100%;display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:baseline;padding:21px 6px;background:transparent;border:0;border-bottom:1px solid var(--line);text-align:left;cursor:pointer;transition:padding-left .4s cubic-bezier(.16,1,.3,1),background .3s}
+.t-tab .no{font-family:var(--serif-en);font-size:15px;color:var(--rose);letter-spacing:.02em}
+.t-tab .name{font-family:var(--serif-kr);font-size:clamp(19px,1.9vw,26px);letter-spacing:-.025em;line-height:1.3;color:var(--ink);transition:color .3s}
+.t-tab .cnt{font-size:10.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.t-tab:hover{padding-left:12px}
+.t-tab:hover .name{color:var(--rose-deep)}
+.t-tab.on{background:linear-gradient(90deg,rgba(178,107,83,.1),transparent 88%);border-bottom-color:var(--rose)}
+.t-tab.on .name,.t-tab.on .no{color:var(--rose-deep)}
+.t-panel{display:none}
+.t-panel.on{display:block;animation:panelIn .65s cubic-bezier(.16,1,.3,1) both}
+@keyframes panelIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.t-visual{position:relative;overflow:hidden;border-radius:2px;aspect-ratio:16/9.5;background:var(--bg-2)}
+.t-visual img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.16,1,.3,1)}
+.t-panel:hover .t-visual img{transform:scale(1.03)}
+.t-tag{position:absolute;left:16px;bottom:16px;background:rgba(253,251,247,.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:8px 12px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--body)}
+.t-body{padding-top:24px}
+.t-body h3{font-family:var(--serif-kr);font-weight:400;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.03em;line-height:1.25}
+.t-body > p{margin-top:12px;font-size:14.5px;line-height:1.85;color:var(--body);max-width:640px;word-break:keep-all}
+.t-list{margin-top:22px;border-top:1px solid var(--line)}
+.t-list li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 2px;border-bottom:1px solid var(--line-soft)}
+.t-list b{display:block;font-size:15px;font-weight:600;letter-spacing:-.02em}
+.t-list small{display:block;margin-top:3px;font-size:12px;color:var(--muted);letter-spacing:.01em}
+.t-list .price{font-family:var(--serif-en);font-size:17px;color:var(--ink);white-space:nowrap;letter-spacing:.01em}
+.treat-note{margin-top:24px;font-size:12px;color:var(--muted);line-height:1.7}
+
+/* ---------- equipment (dark) ---------- */
+.equip{background:var(--dark);color:#EDE7DE;position:relative;overflow:hidden}
+.equip::after{content:"LUMEN";position:absolute;left:-1%;bottom:-9%;font-family:var(--serif-en);font-size:clamp(160px,26vw,400px);font-weight:400;letter-spacing:.02em;color:rgba(245,240,233,.032);line-height:1;pointer-events:none}
+.equip .wrap{position:relative;z-index:1}
+.equip .sec-label{color:#A3988C}
+.equip .sec-label::before{background:#C08568}
+.equip .sec-h2{color:#F6F1E9}
+.equip .sec-h2 em{color:#D79A7E}
+.equip .sec-lead{color:#B0A599}
+.equip-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4.5vw,64px);align-items:stretch}
+.equip-visual{display:flex;flex-direction:column}
+.equip-visual .ph{overflow:hidden;border-radius:2px;background:#0F0C0A;flex:1;min-height:340px}
+.equip-visual .ph img{width:100%;height:100%;object-fit:cover}
+.equip-visual figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#8E8378}
+.equip-table{border-top:1px solid rgba(245,240,233,.22)}
+.eq-head,.eq-row{display:grid;grid-template-columns:32px 1.2fr 1fr 1fr;gap:14px;align-items:baseline}
+.eq-head{padding:11px 2px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8E8378;border-bottom:1px solid rgba(245,240,233,.16)}
+.eq-row{padding:18px 2px;border-bottom:1px solid rgba(245,240,233,.12);transition:padding-left .4s cubic-bezier(.16,1,.3,1)}
+.eq-row:hover{padding-left:8px}
+.eq-row .no{font-family:var(--serif-en);font-size:14px;color:#D79A7E}
+.eq-row .nm b{display:block;font-family:var(--serif-kr);font-weight:400;font-size:clamp(17px,1.5vw,21px);color:#F4EFE7;letter-spacing:-.02em;line-height:1.3}
+.eq-row .nm small{display:block;margin-top:3px;font-size:10.5px;letter-spacing:.08em;color:#8E8378;text-transform:uppercase}
+.eq-row .sp{font-family:var(--serif-en);font-size:14px;color:#D9CFC3;letter-spacing:.02em}
+.eq-row .use{font-size:12.5px;color:#A99E92;line-height:1.5}
+.proto-head{display:flex;align-items:center;gap:18px;margin-top:clamp(44px,5.5vw,76px);padding-top:clamp(28px,3.4vw,44px);border-top:1px solid rgba(245,240,233,.18)}
+.proto-head .sec-label{margin-bottom:0}
+.proto-head p{font-family:var(--serif-kr);font-size:clamp(17px,1.8vw,22px);color:#EDE7DE;letter-spacing:-.02em}
+.proto-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,32px);margin-top:clamp(20px,2.6vw,32px)}
+.proto{border-top:1px solid rgba(245,240,233,.2);padding-top:20px}
+.proto .no{font-family:var(--serif-en);font-size:14px;color:#D79A7E;letter-spacing:.04em}
+.proto h3{font-family:var(--serif-kr);font-weight:400;font-size:clamp(21px,2vw,27px);letter-spacing:-.03em;margin-top:10px;color:#F4EFE7}
+.proto p{margin-top:10px;font-size:13.5px;line-height:1.8;color:#A99E92;word-break:keep-all}
+
+/* ---------- quote band ---------- */
+.quote-band{padding:clamp(56px,7vw,100px) 0;background:var(--bg)}
+.qb-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4.5vw,72px);align-items:center}
+.qb-img{overflow:hidden;border-radius:2px;aspect-ratio:4/3;background:var(--bg-2)}
+.qb-img img{width:100%;height:100%;object-fit:cover}
+.qb-copy .sec-label{margin-bottom:8px}
+.qb-copy blockquote{font-family:var(--serif-kr);font-weight:400;font-size:clamp(24px,3vw,40px);line-height:1.52;letter-spacing:-.035em;color:var(--ink);word-break:keep-all}
+.qb-copy .sig{display:block;margin-top:22px;font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.qb-copy .sig b{color:var(--ink);font-weight:600}
+
+/* ---------- doctors ---------- */
+.doctors{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.6vw,36px);align-items:start}
+.doc-ph{position:relative;overflow:hidden;border-radius:2px;aspect-ratio:4/5;background:var(--bg-2)}
+.doc-ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.16,1,.3,1)}
+.doc:hover .doc-ph img{transform:scale(1.03)}
+.doc-role{position:absolute;left:12px;top:12px;background:rgba(253,251,247,.93);padding:5px 10px;font-size:10.5px;letter-spacing:.08em;color:var(--ink)}
+.doc-name{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:18px}
+.doc-name h3{font-family:var(--serif-kr);font-weight:400;font-size:clamp(22px,2.1vw,28px);letter-spacing:-.03em;line-height:1.2}
+.doc-name span{font-size:12px;color:var(--muted);letter-spacing:.02em}
+.doc-quote{margin-top:10px;font-family:var(--serif-kr);font-size:15px;line-height:1.7;letter-spacing:-.025em;color:var(--rose-deep);word-break:keep-all}
+.doc-list{margin-top:16px;border-top:1px solid var(--line)}
+.doc-list > div{display:grid;grid-template-columns:42px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:12.5px;line-height:1.65}
+.doc-list dt{font-size:10.5px;letter-spacing:.06em;color:var(--muted);font-weight:600;padding-top:2px}
+.doc-list dd{color:var(--body)}
+
+/* ---------- pricing ---------- */
+.price-grid{display:grid;grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr);gap:clamp(28px,4.5vw,72px);align-items:start}
+.price-notes{position:sticky;top:100px}
+.price-card{background:var(--paper);border:1px solid var(--line);padding:18px 22px}
+.price-card .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:13px;color:var(--body)}
+.price-card .row:last-child{border-bottom:0;padding-bottom:2px}
+.price-card .row:first-child{padding-top:2px}
+.price-card .row b{font-family:var(--serif-en);font-size:16px;font-weight:400;color:var(--ink)}
+.price-card .lbl{font-size:11px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:8px}
+.price-notes ul{margin-top:18px;display:flex;flex-direction:column;gap:8px}
+.price-notes li{position:relative;padding-left:14px;font-size:12px;color:var(--muted);line-height:1.7;word-break:keep-all}
+.price-notes li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:1px;background:var(--rose)}
+.price-notes .legal{margin-top:16px;font-size:11.5px;color:var(--muted);line-height:1.7;padding-top:14px;border-top:1px solid var(--line)}
+.price-table{width:100%;border-collapse:collapse}
+.pt-head td{padding:0 2px 10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line)}
+.pt-head td:nth-child(2),.pt-head td:nth-child(3){text-align:right}
+.pt-group td{padding:22px 2px 9px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-deep);border-bottom:1px solid var(--line)}
+.pt-row td{padding:13px 2px;border-bottom:1px solid var(--line-soft);font-size:14px;vertical-align:baseline}
+.pt-row td:first-child b{font-weight:500;letter-spacing:-.01em}
+.pt-row td:first-child small{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+.pt-row td:nth-child(2){font-family:var(--serif-en);font-size:16px;white-space:nowrap;text-align:right;padding-right:24px}
+.pt-row td:nth-child(3){font-size:12.5px;color:var(--body);text-align:right;white-space:nowrap}
+
+/* ---------- booking (dark) ---------- */
+.booking{background:#241C17;color:#EFE9E1;position:relative;overflow:hidden}
+.booking::after{content:"Reserve";position:absolute;right:-1%;bottom:-10%;font-family:var(--serif-en);font-style:italic;font-size:clamp(150px,24vw,380px);font-weight:300;letter-spacing:-.02em;color:rgba(245,240,233,.035);line-height:1;pointer-events:none}
+.booking .wrap{position:relative;z-index:1;padding-top:clamp(64px,8vw,112px);padding-bottom:clamp(64px,8vw,112px)}
+.booking .sec-label{color:#A3988C}
+.booking .sec-label::before{background:#C08568}
+.booking-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,5vw,88px);align-items:start;margin-top:clamp(18px,2.6vw,32px)}
+.booking-info h2{font-family:var(--serif-kr);font-weight:400;font-size:clamp(30px,3.9vw,54px);line-height:1.28;letter-spacing:-.04em;word-break:keep-all;color:#F6F1EA}
+.booking-info h2 em{font-style:normal;color:#D79A7E}
+.booking-info > p{font-size:14.5px;line-height:1.85;color:#B7ACA0;margin-top:20px;max-width:400px;word-break:keep-all}
+.booking-facts{margin-top:32px;border-top:1px solid rgba(245,240,233,.2)}
+.booking-facts li{display:grid;grid-template-columns:86px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid rgba(245,240,233,.12);font-size:13px;line-height:1.65;color:#D6CCC0}
+.booking-facts li span:first-child{color:#9C9084;font-size:11.5px;letter-spacing:.06em}
+.booking-card{background:var(--paper);color:var(--ink);border-radius:2px;padding:clamp(22px,3vw,40px);box-shadow:0 30px 60px -40px rgba(0,0,0,.65)}
+.b-step + .b-step{margin-top:22px}
+.b-step .st{display:flex;align-items:baseline;gap:9px;font-size:11.5px;font-weight:600;letter-spacing:.1em;color:var(--muted);margin-bottom:11px;text-transform:uppercase}
+.b-step .st i{font-family:var(--serif-en);font-size:15px;font-style:normal;color:var(--rose-deep);letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:2px;padding:10px 14px;font-size:13px;cursor:pointer;transition:background .22s,color .22s,border-color .22s;line-height:1.3;text-align:left}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#F7F2EA}
+.chip.date{min-width:86px;text-align:center;padding:10px 12px}
+.chip.date .d{display:block;font-size:13px;font-weight:600}
+.chip.date .w{display:block;font-size:10.5px;opacity:.6;margin-top:1px}
+.chip.date:disabled{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+.chip.time{font-variant-numeric:tabular-nums;min-width:70px;text-align:center;padding:10px 10px}
+.chip.time:disabled{opacity:.28;cursor:not-allowed;text-decoration:line-through;background:transparent;color:var(--ink);border-color:var(--line)}
+.b-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.field input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);padding:9px 0 10px;font-size:15px;outline:none;border-radius:0;transition:border-color .3s}
+.field input:focus{border-color:var(--rose-deep)}
+.field input::placeholder{color:#AFA69C}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:22px;font-size:12.5px;line-height:1.65;color:var(--body);cursor:pointer;position:relative}
+.consent input{appearance:none;-webkit-appearance:none;width:18px;height:18px;flex:none;border:1px solid rgba(33,27,22,.34);border-radius:2px;margin-top:1px;background:transparent;cursor:pointer;position:relative;transition:background .2s,border-color .2s}
+.consent input:checked{background:var(--rose-deep);border-color:var(--rose-deep)}
+.consent input:checked::after{content:"";position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid #fff;border-width:0 1.5px 1.5px 0;transform:rotate(40deg)}
+.consent b{font-weight:600;color:var(--ink)}
+.consent small{display:block;font-size:11px;color:var(--muted);margin-top:2px;line-height:1.6}
+.consent.err input{border-color:#B0412F}
+.consent-err{display:none;margin-top:6px;font-size:11.5px;color:#B0412F}
+.b-summary{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:22px;padding:14px 16px;background:var(--sand);font-size:13px;color:var(--ink)}
+.b-summary b{font-weight:600}
+.b-summary .ph-text{color:var(--muted)}
+.booking-card .btn{width:100%;margin-top:16px;padding:17px 24px}
+.b-note{margin-top:12px;font-size:11.5px;color:var(--muted);text-align:center;line-height:1.65}
+.b-done{display:none;margin-top:16px;border:1px solid var(--rose);background:var(--rose-soft);padding:18px 20px;font-size:13.5px;line-height:1.75;color:var(--ink)}
+.b-done strong{display:block;font-family:var(--serif-kr);font-size:18px;font-weight:400;margin-bottom:3px}
+
+/* ---------- visit ---------- */
+.visit{background:var(--paper);border-top:1px solid var(--line)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(28px,4.5vw,72px);align-items:stretch}
+.hours{border:1px solid var(--line);background:var(--bg);padding:clamp(18px,2.2vw,26px)}
+.hours-head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.hours-head b{font-family:var(--serif-kr);font-weight:400;font-size:19px;letter-spacing:-.02em}
+.hours-head span{font-size:10.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.hours dl > div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid var(--line-soft)}
+.hours dt{font-size:13.5px;color:var(--ink);font-weight:500}
+.hours dd{font-family:var(--serif-en);font-size:16px;color:var(--ink);letter-spacing:.01em;white-space:nowrap}
+.hours dd small{font-family:'Pretendard';font-size:10.5px;color:var(--rose-deep);margin-left:6px;letter-spacing:.02em}
+.hours .off dt,.hours .off dd{color:var(--muted)}
+.hours-note{margin-top:12px;font-size:11.5px;color:var(--muted);line-height:1.65}
+.visit-list{margin-top:22px;border-top:1px solid var(--line)}
+.visit-list li{display:grid;grid-template-columns:86px 1fr;gap:16px;padding:15px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px;line-height:1.7}
+.visit-list .k{font-size:11.5px;letter-spacing:.08em;color:var(--muted);font-weight:600;padding-top:2px}
+.visit-list .v strong{font-weight:600}
+.visit-list .v small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.map-box{position:relative;min-height:460px;border:1px solid var(--line);overflow:hidden;background:var(--bg-2)}
+.map-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) sepia(.18) contrast(1.02) brightness(1.03)}
+.map-tag{position:absolute;left:16px;bottom:16px;z-index:2;background:var(--paper);border:1px solid var(--line);padding:10px 14px;font-size:11.5px;letter-spacing:.04em;display:flex;gap:8px;align-items:center}
+.map-tag i{width:6px;height:6px;border-radius:50%;background:var(--rose-deep);display:block}
+
+/* ---------- footer ---------- */
+footer{background:var(--dark);color:#B8ADA1;padding:clamp(44px,5vw,72px) 0 30px;overflow:hidden}
+.foot-top{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:28px;padding-bottom:clamp(32px,4vw,52px);border-bottom:1px solid rgba(245,240,233,.14)}
+.foot-top .brand .word{color:#F3EEE6}
+.foot-top .brand small{color:#8E8378}
+.foot-top p{font-size:13px;color:#9B9084;line-height:1.8;max-width:320px;margin-top:14px;word-break:keep-all}
+.foot-top h4{font-size:11px;letter-spacing:.16em;color:#84786D;font-weight:600;margin-bottom:14px;text-transform:uppercase}
+.foot-top li{font-size:13px;line-height:2.05;color:#C3B8AC}
+.foot-top a:hover{color:#fff}
+.foot-word{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:clamp(20px,3vw,36px)}
+.foot-word .w{font-family:var(--serif-en);font-weight:400;font-size:clamp(88px,19vw,270px);line-height:.82;letter-spacing:.04em;color:#F0EAE1}
+.foot-word p{font-size:11.5px;line-height:1.8;color:#877C70;max-width:340px;text-align:right;padding-bottom:8px;word-break:keep-all}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:11.5px;color:#84786D;margin-top:20px}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1.05s cubic-bezier(.16,1,.3,1),transform 1.05s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+.reveal-img{clip-path:inset(0 0 100% 0);transition:clip-path 1.35s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.reveal-img.in{clip-path:inset(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){.reveal,.reveal-img{opacity:1;transform:none;clip-path:none;transition:none}.hero-main img{transform:none}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){.nav{display:none}}
+@media (max-width:920px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-figure{padding-left:0;padding-right:20px}
+  .hero-cap{padding-left:0}
+  .hero-note{right:0;top:20px;max-width:212px}
+  .trust-grid{grid-template-columns:1fr 1fr;gap:22px 0}
+  .trust-item:nth-child(3){border-left:0;padding-left:0}
+  .sec-top{grid-template-columns:1fr}
+  .sec-lead{justify-self:start;text-align:left}
+  .treat-grid{grid-template-columns:1fr}
+  .t-tabs{display:flex;overflow-x:auto;border-top:0;border-bottom:1px solid var(--line);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .t-tabs::-webkit-scrollbar{display:none}
+  .t-tab{flex:none;width:auto;display:flex;align-items:baseline;gap:8px;padding:14px 16px;border-bottom:2px solid transparent;border-right:1px solid var(--line-soft)}
+  .t-tab .name{font-size:17px}
+  .t-tab .cnt{display:none}
+  .t-tab:hover{padding-left:16px}
+  .t-tab.on{background:transparent;border-bottom-color:var(--rose-deep)}
+  .equip-grid{grid-template-columns:1fr}
+  .equip-visual .ph{min-height:0;aspect-ratio:16/9}
+  .eq-head{display:none}
+  .eq-row{grid-template-columns:28px 1fr auto;gap:4px 12px;padding:16px 2px}
+  .eq-row .no{grid-row:1/3;align-self:start}
+  .eq-row .nm{grid-column:2;grid-row:1}
+  .eq-row .sp{grid-column:2;grid-row:2;font-size:12.5px}
+  .eq-row .use{grid-column:3;grid-row:1/3;align-self:center;text-align:right;max-width:116px;font-size:11.5px}
+  .proto-grid{grid-template-columns:1fr;gap:0}
+  .proto{padding:18px 0}
+  .qb-grid{grid-template-columns:1fr}
+  .doc-grid{grid-template-columns:1fr;gap:36px}
+  .doc{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:22px;align-items:start}
+  .doc-name{margin-top:0}
+  .price-grid{grid-template-columns:1fr}
+  .price-notes{position:static}
+  .booking-grid{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr}
+  .map-box{min-height:320px;height:360px}
+  .foot-top{grid-template-columns:1fr 1fr}
+  .foot-top > div:first-child{grid-column:1/-1}
+  .foot-word{flex-direction:column;align-items:flex-start}
+  .foot-word p{text-align:left;padding-bottom:0}
+}
+@media (max-width:600px){
+  .topbar .wrap span:last-child{display:none}
+  .site-head{height:64px}
+  .brand .word{font-size:24px}
+  .hero h1{font-size:clamp(38px,11.4vw,54px)}
+  .hero-figure{padding-right:0}
+  .hero-main{max-height:none}
+  .hero-inset{width:32%}
+  .hero-note{position:static;max-width:none;margin-top:14px;box-shadow:none;width:100%;display:flex;gap:14px;align-items:flex-start}
+  .hero-note .n{font-size:20px;margin-bottom:0}
+  .b-fields{grid-template-columns:1fr}
+  .booking-card{padding:22px 18px}
+  .doc{grid-template-columns:1fr;gap:14px}
+  .doc-ph{aspect-ratio:1/1}
+  .doc-ph img{object-position:center 22%}
+  .t-list li{flex-direction:column;align-items:flex-start;gap:4px}
+  .t-list .price{font-size:15px}
+  .visit-list li{grid-template-columns:72px 1fr}
+  .pt-row td{font-size:12.5px;padding:11px 1px}
+  .pt-row td:nth-child(2){font-size:14px;padding-right:10px}
+  .pt-row td:nth-child(3){white-space:normal;font-size:11px;width:76px}
+  .qb-copy blockquote br{display:none}
+  .foot-bottom{flex-direction:column;gap:6px}
+  .proto-head{flex-direction:column;align-items:flex-start;gap:6px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><b>압구정로데오역 4번 출구 도보 3분</b> · 전 진료 예약제</span>
+    <span>평일 10:00 – 19:00 · 화·목 야간 21:00 · 토 10:00 – 15:00</span>
+  </div>
+</div>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap">
+    <a href="#" class="brand"><span class="word">LUMEN</span><small>DERMATOLOGY</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#treatments">진료 분야</a>
+      <a href="#equipment">장비 · 시스템</a>
+      <a href="#doctors">의료진</a>
+      <a href="#pricing">비급여 안내</a>
+      <a href="#booking">상담 예약</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+    <a href="#booking" class="head-reserve">상담 예약 <span>↘</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow reveal">
+            <span class="demo-pill">Portfolio Demo · 가상의 클리닉</span>
+            <span>Lumen Dermatology — Apgujeong, Seoul</span>
+          </div>
+          <h1 class="reveal" style="--d:90ms">
+            피부의 결을,<br><em>정밀하게</em> 봅니다.
+            <span class="h1-en">Skin, read closely.</span>
+          </h1>
+          <p class="hero-lead reveal" style="--d:180ms">
+            같은 고민이라도 피부의 두께와 색, 생활 습관은 다릅니다.
+            루멘은 3D 피부 진단과 피부과 전문의의 대면 진료를 거쳐,
+            지금 내 피부에 꼭 필요한 치료만 설계합니다.
+          </p>
+          <div class="hero-actions reveal" style="--d:260ms">
+            <a href="#booking" class="btn">상담 예약하기</a>
+            <a href="#treatments" class="btn btn-line">진료 분야 보기</a>
+          </div>
+          <div class="hero-meta reveal" style="--d:320ms">
+            <span><i></i>피부과 전문의 3인 상시 진료</span>
+            <span><i></i>3D 피부 진단</span>
+            <span><i></i>전 진료 예약제</span>
+          </div>
+        </div>
+        <figure class="hero-figure reveal-img" style="--d:120ms">
+          <div class="hero-main"><img src="/assets/img/derma/hero.jpg" alt="자연광이 드는 루멘 피부과 시술실과 의료용 레이저 장비"></div>
+          <div class="hero-inset"><div class="ph"><img src="/assets/img/derma/detail.jpg" alt="트래버틴 카운터 위에 정돈된 타월과 스킨케어 용기"></div></div>
+          <div class="hero-note">
+            <span class="n">01</span>
+            <p><b>진단이 먼저입니다.</b>3D 피부 분석과 전문의 대면 진료 없이 시술을 권하지 않습니다.</p>
+          </div>
+          <figcaption class="hero-cap"><span>LUMEN Clinic — Treatment Room 01</span><span>Apgujeong</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-grid">
+        <div class="trust-item reveal"><div class="n">3<small>인</small></div><p>피부과 전문의 상시 진료</p></div>
+        <div class="trust-item reveal" style="--d:80ms"><div class="n">12<small>종</small></div><p>정품 의료장비 보유</p></div>
+        <div class="trust-item reveal" style="--d:160ms"><div class="n">2011</div><p>압구정 개원 · 진료 15년</p></div>
+        <div class="trust-item reveal" style="--d:240ms"><div class="n">1:1</div><p>전 진료 예약제 · 대면 진료</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TREATMENTS -->
+  <section class="sec" id="treatments">
+    <div class="wrap">
+      <div class="sec-top">
+        <div>
+          <div class="sec-label reveal">01 — Treatments</div>
+          <h2 class="sec-h2 reveal">고민에 맞춰, <em>치료도 다르게.</em></h2>
+        </div>
+        <p class="sec-lead reveal">여섯 가지 진료 분야를 중심으로 진단부터 시술·경과 관리까지 한 곳에서 이어갑니다. 분야를 선택해 주요 프로그램과 예시 비용을 확인하세요.</p>
+      </div>
+
+      <div class="treat-grid reveal">
+        <div class="t-tabs" role="tablist" aria-label="진료 분야">
+          <button class="t-tab on" type="button" role="tab" aria-selected="true" aria-controls="panel-acne" id="tab-acne" data-tab="acne">
+            <span class="no">01</span><span class="name">여드름 · 흉터</span><span class="cnt">3 programs</span>
+          </button>
+          <button class="t-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-pigment" id="tab-pigment" data-tab="pigment">
+            <span class="no">02</span><span class="name">색소 · 기미</span><span class="cnt">3 programs</span>
+          </button>
+          <button class="t-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-lifting" id="tab-lifting" data-tab="lifting">
+            <span class="no">03</span><span class="name">탄력 · 리프팅</span><span class="cnt">2 programs</span>
+          </button>
+          <button class="t-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-pore" id="tab-pore" data-tab="pore">
+            <span class="no">04</span><span class="name">모공 · 피부결</span><span class="cnt">3 programs</span>
+          </button>
+          <button class="t-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-rosacea" id="tab-rosacea" data-tab="rosacea">
+            <span class="no">05</span><span class="name">홍조 · 민감피부</span><span class="cnt">2 programs</span>
+          </button>
+        </div>
+
+        <div class="t-panels">
+          <div class="t-panel on" id="panel-acne" data-panel="acne" role="tabpanel" aria-labelledby="tab-acne">
+            <div class="t-visual">
+              <img src="/assets/img/derma/treatment.jpg" alt="보호 안경을 쓴 환자의 뺨에 레이저 핸드피스를 대는 피부과 전문의">
+              <span class="t-tag">01 — Acne &amp; Scar</span>
+            </div>
+            <div class="t-body">
+              <h3>여드름 · 흉터</h3>
+              <p>염증성 여드름의 진정부터 꺼진 뒤 남은 붉은 자국과 흉터까지, 피부 상태에 따라 치료 순서를 나눕니다. 급하게 자극하기보다 염증을 가라앉힌 뒤 단계적으로 접근합니다.</p>
+              <ul class="t-list">
+                <li><div><b>여드름 진정 케어</b><small>50분 · 4–6회 권장</small></div><span class="price">1회 70,000원</span></li>
+                <li><div><b>프락셔널 레이저 (흉터)</b><small>40분 · 3–5회 권장</small></div><span class="price">1회 250,000원</span></li>
+                <li><div><b>흉터 집중 케어</b><small>60분 · 상태별 설계 · 피하 박리 병행 가능</small></div><span class="price">1회 300,000원~</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="t-panel" id="panel-pigment" data-panel="pigment" role="tabpanel" aria-labelledby="tab-pigment">
+            <div class="t-visual">
+              <img src="/assets/img/derma/consult.jpg" alt="모니터의 피부 분석 화면을 함께 보며 설명하는 피부과 전문의">
+              <span class="t-tag">02 — Pigment &amp; Melasma</span>
+            </div>
+            <div class="t-body">
+              <h3>색소 · 기미</h3>
+              <p>기미, 잡티, 검버섯은 색소의 깊이와 원인이 제각각입니다. 진단 후 저자극 토닝에서 시작해 반응을 보며 단계적으로 조정합니다. 자외선 차단과 생활 관리도 함께 안내합니다.</p>
+              <ul class="t-list">
+                <li><div><b>레이저 토닝</b><small>30분 · 10회 이상 권장</small></div><span class="price">1회 60,000원</span></li>
+                <li><div><b>피코초 레이저</b><small>30분 · 3–5회 권장</small></div><span class="price">1회 180,000원</span></li>
+                <li><div><b>기미 집중 케어</b><small>40분 · 상태별 설계</small></div><span class="price">1회 220,000원~</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="t-panel" id="panel-lifting" data-panel="lifting" role="tabpanel" aria-labelledby="tab-lifting">
+            <div class="t-visual">
+              <img src="/assets/img/derma/corridor.jpg" alt="트래버틴 벽과 아치가 있는 루멘 피부과의 조용한 복도">
+              <span class="t-tag">03 — Firming &amp; Lifting</span>
+            </div>
+            <div class="t-body">
+              <h3>탄력 · 리프팅</h3>
+              <p>늘어진 방향과 원인에 따라 초음파, 레이저, 미세전류를 조합합니다. 과한 자극보다 피부가 스스로 회복하는 힘을 살리는 방향으로 설계합니다.</p>
+              <ul class="t-list">
+                <li><div><b>고강도 집속 초음파 (HIFU)</b><small>60분 · 1회 · 6–12개월 유지 관리</small></div><span class="price">1회 350,000원~</span></li>
+                <li><div><b>탄력 레이저 리프팅</b><small>40분 · 3회 권장</small></div><span class="price">1회 200,000원</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="t-panel" id="panel-pore" data-panel="pore" role="tabpanel" aria-labelledby="tab-pore">
+            <div class="t-visual">
+              <img src="/assets/img/derma/device.jpg" alt="브러시드 브론즈 트림의 화이트 의료용 레이저 장비 디테일">
+              <span class="t-tag">04 — Pore &amp; Texture</span>
+            </div>
+            <div class="t-body">
+              <h3>모공 · 피부결</h3>
+              <p>모공의 크기와 피지 분비, 각질 상태를 함께 봅니다. 자극을 줄이고 결을 고르게 하는 데 초점을 두며, 시술 후 장벽 회복 기간을 충분히 둡니다.</p>
+              <ul class="t-list">
+                <li><div><b>모공 레이저 (프락셔널)</b><small>40분 · 3–5회 권장</small></div><span class="price">1회 250,000원</span></li>
+                <li><div><b>화학적 박피</b><small>30분 · 4–6회 권장</small></div><span class="price">1회 80,000원</span></li>
+                <li><div><b>피부결 진정 관리</b><small>60분 · 4회 권장</small></div><span class="price">1회 100,000원</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="t-panel" id="panel-rosacea" data-panel="rosacea" role="tabpanel" aria-labelledby="tab-rosacea">
+            <div class="t-visual">
+              <img src="/assets/img/derma/lounge.jpg" alt="트래버틴 카운터와 부클 소파가 있는 루멘 피부과 라운지">
+              <span class="t-tag">05 — Redness &amp; Sensitive</span>
+            </div>
+            <div class="t-body">
+              <h3>홍조 · 민감피부</h3>
+              <p>따가움과 붉은기가 반복된다면 피부 장벽을 먼저 살펴야 합니다. 자극이 적은 빛 치료와 장벽 회복 관리를 함께 진행하고, 생활 속 유발 요인도 정리합니다.</p>
+              <ul class="t-list">
+                <li><div><b>홍조 빛 치료 (IPL)</b><small>30분 · 3–5회 권장</small></div><span class="price">1회 150,000원</span></li>
+                <li><div><b>민감성 피부 진정 케어</b><small>50분 · 4회 권장</small></div><span class="price">1회 90,000원</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="treat-note reveal">※ 표시된 비용과 권장 횟수는 데모용 예시입니다. 치료 효과에는 개인차가 있으며, 시술 후 부작용이 발생할 수 있으므로 전문의와 충분히 상담하세요.</p>
+    </div>
+  </section>
+
+  <!-- EQUIPMENT & SYSTEM (dark) -->
+  <section class="sec equip" id="equipment">
+    <div class="wrap">
+      <div class="sec-top">
+        <div>
+          <div class="sec-label reveal">02 — Equipment &amp; System</div>
+          <h2 class="sec-h2 reveal">장비의 스펙보다, <em>쓰는 원칙</em>이 중요합니다.</h2>
+        </div>
+        <p class="sec-lead reveal">같은 장비라도 누가, 어떤 기준으로 쓰는지에 따라 결과가 달라집니다. 루멘은 장비의 성능과 함께 사용 원칙을 기록하고 지킵니다.</p>
+      </div>
+
+      <div class="equip-grid">
+        <figure class="equip-visual reveal-img">
+          <div class="ph"><img src="/assets/img/derma/device.jpg" alt="루멘 피부과의 화이트·브론즈 톤 의료용 레이저 장비 클로즈업"></div>
+          <figcaption><span>Lumen Device Line-up — 대표 장비 05</span><span>04 / 12</span></figcaption>
+        </figure>
+
+        <div class="equip-table reveal" style="--d:120ms">
+          <div class="eq-head"><span>No.</span><span>장비</span><span>스펙</span><span>주요 용도</span></div>
+          <div class="eq-row">
+            <span class="no">01</span>
+            <div class="nm"><b>피코초 레이저</b><small>Pico-second Laser</small></div>
+            <span class="sp">532 · 755 · 1064 nm</span>
+            <span class="use">색소 · 문신 · 토닝</span>
+          </div>
+          <div class="eq-row">
+            <span class="no">02</span>
+            <div class="nm"><b>프락셔널 CO₂ 레이저</b><small>Fractional CO₂</small></div>
+            <span class="sp">10,600 nm</span>
+            <span class="use">여드름 흉터 · 모공 · 피부결</span>
+          </div>
+          <div class="eq-row">
+            <span class="no">03</span>
+            <div class="nm"><b>고강도 집속 초음파</b><small>HIFU</small></div>
+            <span class="sp">2.0 · 3.0 · 4.5 mm</span>
+            <span class="use">탄력 · 리프팅</span>
+          </div>
+          <div class="eq-row">
+            <span class="no">04</span>
+            <div class="nm"><b>의료용 IPL</b><small>Intense Pulsed Light</small></div>
+            <span class="sp">500 – 1,200 nm</span>
+            <span class="use">홍조 · 색소 · 모공</span>
+          </div>
+          <div class="eq-row">
+            <span class="no">05</span>
+            <div class="nm"><b>3D 피부 진단</b><small>Skin Analysis</small></div>
+            <span class="sp">표면 · 색소 · 모공</span>
+            <span class="use">진료 전 피부 분석</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="proto-head reveal">
+        <span class="sec-label">Lumen Protocol</span>
+        <p>시술 전, 루멘이 지키는 세 가지.</p>
+      </div>
+      <div class="proto-grid">
+        <div class="proto reveal">
+          <span class="no">01</span>
+          <h3>진단이 먼저</h3>
+          <p>3D 피부 분석과 전문의 대면 진료 없이 시술을 권하지 않습니다. 피부 두께·색소·모공 상태를 먼저 읽습니다.</p>
+        </div>
+        <div class="proto reveal" style="--d:90ms">
+          <span class="no">02</span>
+          <h3>정품 · 정량</h3>
+          <p>인증된 정품 팁과 정해진 에너지로만 시술하고, 사용한 팁과 에너지 수치를 매번 기록합니다.</p>
+        </div>
+        <div class="proto reveal" style="--d:180ms">
+          <span class="no">03</span>
+          <h3>필요한 만큼만</h3>
+          <p>과시술을 지양합니다. 경과를 확인하며 횟수와 강도를 조절하고, 더 이상 필요하지 않으면 멈춥니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE BAND -->
+  <section class="quote-band">
+    <div class="wrap qb-grid">
+      <div class="qb-img reveal-img"><img src="/assets/img/derma/consult.jpg" alt="피부 분석 화면을 보며 환자에게 설명하는 김서윤 대표원장"></div>
+      <div class="qb-copy reveal" style="--d:100ms">
+        <span class="sec-label">Director's Note</span>
+        <blockquote>“좋은 시술은 많이 하는 것이 아니라,<br>지금 피부에 맞게 하는 것입니다.”</blockquote>
+        <span class="sig"><b>김서윤</b> — 대표원장 · 피부과 전문의</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTORS -->
+  <section class="sec doctors" id="doctors">
+    <div class="wrap">
+      <div class="sec-top">
+        <div>
+          <div class="sec-label reveal">03 — Doctors</div>
+          <h2 class="sec-h2 reveal">피부를 보는 눈은, <em>경험에서 나옵니다.</em></h2>
+        </div>
+        <p class="sec-lead reveal">세 명의 피부과 전문의가 모든 진료를 직접 봅니다. 시술 전 진단과 상담, 시술, 경과 확인까지 같은 의료진이 이어서 담당합니다.</p>
+      </div>
+
+      <div class="doc-grid">
+        <article class="doc reveal">
+          <figure class="doc-ph">
+            <img src="/assets/img/derma/doctor-1.jpg" alt="루멘 피부과 김서윤 대표원장">
+            <span class="doc-role">대표원장</span>
+          </figure>
+          <div class="doc-info">
+            <div class="doc-name"><h3>김서윤</h3><span>피부과 전문의</span></div>
+            <p class="doc-quote">“색소와 흉터는 서두르지 않고, 오래 봐야 하는 고민입니다.”</p>
+            <dl class="doc-list">
+              <div><dt>학력</dt><dd>연세대학교 의과대학 졸업 · 세브란스병원 피부과 전문의</dd></div>
+              <div><dt>경력</dt><dd>前 세브란스병원 피부과 임상강사<br>2011 루멘 피부과 개원</dd></div>
+              <div><dt>학회</dt><dd>대한피부과의사회 · 대한레이저피부모발학회 정회원</dd></div>
+              <div><dt>분야</dt><dd>색소 · 기미 / 여드름 흉터</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="doc reveal" style="--d:100ms">
+          <figure class="doc-ph">
+            <img src="/assets/img/derma/doctor-2.jpg" alt="루멘 피부과 박준호 원장">
+            <span class="doc-role">원장</span>
+          </figure>
+          <div class="doc-info">
+            <div class="doc-name"><h3>박준호</h3><span>피부과 전문의</span></div>
+            <p class="doc-quote">“여드름은 없애는 것이 아니라, 다시 올라오지 않게 관리하는 것입니다.”</p>
+            <dl class="doc-list">
+              <div><dt>학력</dt><dd>고려대학교 의과대학 졸업 · 고려대 안암병원 피부과 전문의</dd></div>
+              <div><dt>경력</dt><dd>前 고려대 안암병원 피부과 임상강사<br>2016 루멘 피부과 합류</dd></div>
+              <div><dt>학회</dt><dd>대한피부과학회 · 대한미용피부외과학회 정회원</dd></div>
+              <div><dt>분야</dt><dd>여드름 · 흉터 / 피부 종양</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="doc reveal" style="--d:200ms">
+          <figure class="doc-ph">
+            <img src="/assets/img/derma/doctor-3.jpg" alt="루멘 피부과 이하린 원장">
+            <span class="doc-role">원장</span>
+          </figure>
+          <div class="doc-info">
+            <div class="doc-name"><h3>이하린</h3><span>피부과 전문의</span></div>
+            <p class="doc-quote">“민감한 피부일수록 덜 자극하고, 더 오래 살피는 치료가 필요합니다.”</p>
+            <dl class="doc-list">
+              <div><dt>학력</dt><dd>성균관대학교 의과대학 졸업 · 삼성서울병원 피부과 전문의</dd></div>
+              <div><dt>경력</dt><dd>前 삼성서울병원 피부과 임상강사<br>2019 루멘 피부과 합류</dd></div>
+              <div><dt>학회</dt><dd>대한피부과학회 · 대한아토피피부염학회 정회원</dd></div>
+              <div><dt>분야</dt><dd>홍조 · 민감피부 / 아토피</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING (비급여 안내) -->
+  <section class="sec" id="pricing">
+    <div class="wrap">
+      <div class="sec-top">
+        <div>
+          <div class="sec-label reveal">04 — Non-covered</div>
+          <h2 class="sec-h2 reveal">비용은, <em>투명하게 먼저.</em></h2>
+        </div>
+        <p class="sec-lead reveal">진료 후 필요한 시술만 안내하고, 예상 횟수와 비용을 서면으로 정리해 드립니다. 아래는 대표 비급여 항목의 예시 금액입니다.</p>
+      </div>
+
+      <div class="price-grid">
+        <div class="price-notes reveal">
+          <div class="price-card">
+            <span class="lbl">진료비 (예시)</span>
+            <div class="row"><span>초진 진료</span><b>15,000원</b></div>
+            <div class="row"><span>재진 진료</span><b>10,000원</b></div>
+          </div>
+          <ul>
+            <li>모든 금액은 부가세 포함 · 1회 기준 예시입니다.</li>
+            <li>시술 횟수와 강도는 진료 후 개인별로 정해집니다.</li>
+            <li>패키지는 진료 후 자세히 안내해 드립니다.</li>
+          </ul>
+          <p class="legal">실제 의료기관이라면 의료법에 따라 비급여 진료비용을 홈페이지와 접수처에 게시합니다. 본 페이지는 포트폴리오 데모로, 실제 진료비가 아닙니다.</p>
+        </div>
+
+        <div class="price-table-wrap reveal" style="--d:100ms">
+          <table class="price-table">
+            <tbody>
+              <tr class="pt-head"><td>시술 항목</td><td>1회</td><td>패키지 기준</td></tr>
+              <tr class="pt-group"><td colspan="3">색소 · 기미</td></tr>
+              <tr class="pt-row"><td><b>레이저 토닝</b><small>저출력 레이저</small></td><td>60,000원</td><td>10회 500,000원</td></tr>
+              <tr class="pt-row"><td><b>피코초 레이저</b><small>색소 · 문신 · 토닝</small></td><td>180,000원</td><td>5회 800,000원</td></tr>
+              <tr class="pt-row"><td><b>기미 집중 케어</b><small>상태별 설계</small></td><td>220,000원~</td><td>상담 후 결정</td></tr>
+              <tr class="pt-group"><td colspan="3">여드름 · 흉터</td></tr>
+              <tr class="pt-row"><td><b>여드름 진정 케어</b><small>압출 · 진정 · 재생</small></td><td>70,000원</td><td>5회 300,000원</td></tr>
+              <tr class="pt-row"><td><b>프락셔널 레이저</b><small>흉터 · 모공</small></td><td>250,000원</td><td>3회 660,000원</td></tr>
+              <tr class="pt-row"><td><b>흉터 집중 케어</b><small>피하 박리 병행 가능</small></td><td>300,000원~</td><td>상담 후 결정</td></tr>
+              <tr class="pt-group"><td colspan="3">탄력 · 리프팅</td></tr>
+              <tr class="pt-row"><td><b>고강도 집속 초음파</b><small>HIFU · 6–12개월</small></td><td>350,000원~</td><td>부위별 상이</td></tr>
+              <tr class="pt-row"><td><b>탄력 레이저 리프팅</b><small>40분</small></td><td>200,000원</td><td>3회 540,000원</td></tr>
+              <tr class="pt-group"><td colspan="3">모공 · 피부결</td></tr>
+              <tr class="pt-row"><td><b>모공 레이저</b><small>프락셔널</small></td><td>250,000원</td><td>3회 660,000원</td></tr>
+              <tr class="pt-row"><td><b>화학적 박피</b><small>각질 · 피지</small></td><td>80,000원</td><td>4회 280,000원</td></tr>
+              <tr class="pt-row"><td><b>피부결 진정 관리</b><small>60분</small></td><td>100,000원</td><td>4회 360,000원</td></tr>
+              <tr class="pt-group"><td colspan="3">홍조 · 민감피부</td></tr>
+              <tr class="pt-row"><td><b>홍조 빛 치료 (IPL)</b><small>붉은기 · 혈관</small></td><td>150,000원</td><td>3회 400,000원</td></tr>
+              <tr class="pt-row"><td><b>민감성 피부 진정 케어</b><small>50분</small></td><td>90,000원</td><td>4회 320,000원</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking" id="booking">
+    <div class="wrap">
+      <div class="sec-label reveal">05 — Reservation</div>
+      <div class="booking-grid">
+        <div class="booking-info reveal">
+          <h2>상담 한 번이면,<br><em>필요한 치료만</em> 보입니다.</h2>
+          <p>어떤 시술이 맞을지 막연하다면 먼저 상담부터 받아 보세요. 3D 피부 진단과 피부과 전문의의 대면 진료를 거쳐, 치료 필요 여부와 예상 횟수·비용을 솔직하게 안내합니다.</p>
+          <ul class="booking-facts">
+            <li><span>상담 시간</span><span>20–30분 · 전문의 직접 진행</span></li>
+            <li><span>피부 진단</span><span>3D 피부 분석 (전 안면)</span></li>
+            <li><span>예약 방식</span><span>전 시간 예약제 · 접수 후 확인 전화</span></li>
+            <li><span>취소 규정</span><span>진료 1일 전까지 무료 · 당일 1회 차감</span></li>
+          </ul>
+        </div>
+
+        <div class="reveal" style="--d:120ms">
+          <form class="booking-card" id="bookingForm" novalidate>
+            <div class="b-step">
+              <div class="st"><i>01</i> 진료 분야 선택</div>
+              <div class="chips" id="fieldChips" role="group" aria-label="진료 분야 선택">
+                <button type="button" class="chip on" data-field="전문의 상담">전문의 상담</button>
+                <button type="button" class="chip" data-field="여드름 · 흉터">여드름 · 흉터</button>
+                <button type="button" class="chip" data-field="색소 · 기미">색소 · 기미</button>
+                <button type="button" class="chip" data-field="탄력 · 리프팅">탄력 · 리프팅</button>
+                <button type="button" class="chip" data-field="모공 · 피부결">모공 · 피부결</button>
+                <button type="button" class="chip" data-field="홍조 · 민감피부">홍조 · 민감피부</button>
+              </div>
+            </div>
+            <div class="b-step">
+              <div class="st"><i>02</i> 날짜 선택</div>
+              <div class="chips" id="dateChips" role="group" aria-label="날짜 선택"></div>
+            </div>
+            <div class="b-step">
+              <div class="st"><i>03</i> 시간 선택</div>
+              <div class="chips" id="timeChips" role="group" aria-label="시간 선택">
+                <button type="button" class="chip time" data-time="10:00">10:00</button>
+                <button type="button" class="chip time" data-time="11:00">11:00</button>
+                <button type="button" class="chip time" data-time="12:00">12:00</button>
+                <button type="button" class="chip time" data-time="14:00">14:00</button>
+                <button type="button" class="chip time" data-time="15:00">15:00</button>
+                <button type="button" class="chip time" data-time="16:00">16:00</button>
+                <button type="button" class="chip time" data-time="17:00">17:00</button>
+                <button type="button" class="chip time" data-time="18:00">18:00</button>
+                <button type="button" class="chip time" data-time="19:00">19:00</button>
+              </div>
+            </div>
+            <div class="b-fields">
+              <div class="field"><label for="bName">이름</label><input type="text" id="bName" placeholder="홍길동" autocomplete="name" required></div>
+              <div class="field"><label for="bPhone">연락처</label><input type="tel" id="bPhone" placeholder="010-0000-0000" autocomplete="tel" required></div>
+            </div>
+            <label class="consent" id="consentWrap" for="bConsent">
+              <input type="checkbox" id="bConsent">
+              <span>
+                <b>[필수]</b> 개인정보 수집·이용에 동의합니다.
+                <small>수집 항목: 이름 · 연락처 / 이용 목적: 예약 확인 및 안내 / 보유 기간: 상담 완료 후 3개월</small>
+              </span>
+            </label>
+            <p class="consent-err" id="consentErr">개인정보 수집·이용에 동의해 주세요.</p>
+            <div class="b-summary" id="bSummary">
+              <span class="ph-text">진료 분야 · 날짜 · 시간을 선택해 주세요</span>
+            </div>
+            <button type="submit" class="btn">상담 예약 신청하기</button>
+            <p class="b-note">접수 후 전문 상담실에서 확인 전화를 드립니다. · 본 페이지는 포트폴리오 데모입니다.</p>
+            <div class="b-done" id="bDone" role="status">
+              <strong>상담 예약이 접수되었습니다. (데모)</strong>
+              확인 후 1영업일 안에 연락드릴게요. 데모 화면에서는 실제로 전송되지 않습니다.
+              <div id="bDoneSum" style="margin-top:8px;font-size:12.5px;color:var(--body)"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="sec visit" id="visit">
+    <div class="wrap">
+      <div class="sec-top">
+        <div>
+          <div class="sec-label reveal">06 — Hours &amp; Visit</div>
+          <h2 class="sec-h2 reveal">진료 시간표와 <em>오시는 길.</em></h2>
+        </div>
+        <p class="sec-lead reveal">전 진료 예약제로 운영합니다. 예약 시간에 맞춰 방문하시면 대기 없이 진료를 받으실 수 있습니다.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="reveal">
+          <div class="hours">
+            <div class="hours-head"><b>진료 시간표</b><span>Hours</span></div>
+            <dl>
+              <div><dt>월 · 수 · 금</dt><dd>10:00 – 19:00</dd></div>
+              <div><dt>화 · 목</dt><dd>10:00 – 21:00 <small>야간진료</small></dd></div>
+              <div><dt>토요일</dt><dd>10:00 – 15:00</dd></div>
+              <div class="off"><dt>일요일 · 공휴일</dt><dd>휴무</dd></div>
+            </dl>
+            <p class="hours-note">점심시간 13:00 – 14:00 · 접수 마감은 진료 종료 30분 전입니다.</p>
+          </div>
+          <ul class="visit-list">
+            <li><span class="k">주소</span><span class="v"><strong>서울 강남구 압구정로 442, 루멘빌딩 4층</strong><small>신사동 · 압구정로데오역 4번 출구 도보 3분</small></span></li>
+            <li><span class="k">주차</span><span class="v"><strong>건물 지하 주차장 3대 (예약제)</strong><small>만차 시 인근 공영주차장 이용 · 주차 등록은 접수처에서</small></span></li>
+            <li><span class="k">문의</span><span class="v"><strong>02-1234-5678 · 카카오톡 채널 @lumenclinic</strong><small>운영 시간 내 순차 답변 · 인스타그램 @lumen.derma</small></span></li>
+            <li><span class="k">예약</span><span class="v"><strong>전 시간 예약제</strong><small>홈페이지 상담 예약 신청 후 전화 확정</small></span></li>
+          </ul>
+        </div>
+
+        <div class="map-box reveal" style="--d:120ms">
+          <iframe title="루멘 피부과 위치 지도" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=127.0280%2C37.5200%2C127.0420%2C37.5310&amp;layer=mapnik&amp;marker=37.5255%2C127.0355"></iframe>
+          <div class="map-tag"><i></i>LUMEN DERMATOLOGY · 압구정</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#" class="brand"><span class="word">LUMEN</span><small>DERMATOLOGY</small></a>
+        <p>진단이 먼저인 피부과. 3D 피부 분석과 피부과 전문의의 대면 진료를 바탕으로, 지금 피부에 필요한 치료만 설계합니다.</p>
+      </div>
+      <div>
+        <h4>Treatment</h4>
+        <ul>
+          <li><a href="#treatments">여드름 · 흉터</a></li>
+          <li><a href="#treatments">색소 · 기미</a></li>
+          <li><a href="#treatments">탄력 · 리프팅</a></li>
+          <li><a href="#treatments">모공 · 피부결</a></li>
+          <li><a href="#treatments">홍조 · 민감피부</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#equipment">장비 · 시스템</a></li>
+          <li><a href="#doctors">의료진 소개</a></li>
+          <li><a href="#pricing">비급여 안내</a></li>
+          <li><a href="#booking">상담 예약</a></li>
+          <li><a href="#visit">진료 시간 · 오시는 길</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-word">
+      <span class="w">LUMEN</span>
+      <p>본 페이지는 웹 제작 포트폴리오용 데모 사이트입니다. LUMEN 피부과는 가상의 의료기관이며, 의료진·주소·진료비·장비 등 모든 정보는 예시입니다. 실제 시술 효과에는 개인차가 있고 부작용이 발생할 수 있으므로, 진료는 피부과 전문의와 상담하세요.</p>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 LUMEN DERMATOLOGY. All rights reserved.</span>
+      <span>Apgujeong-dong, Gangnam-gu, Seoul</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var EMBED = window.self !== window.top;
+  if(EMBED){ document.documentElement.classList.add('embedded'); }
+
+  var head = document.getElementById('siteHead');
+  var onScroll = function(){ head.classList.toggle('scrolled', window.scrollY > 8); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // rect-based scroll reveal (embedded previews show final state immediately)
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal,.reveal-img'));
+  if(EMBED){
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var revealCheck = function(){
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      revealEls = revealEls.filter(function(el){
+        var r = el.getBoundingClientRect();
+        if(r.top < vh * 0.94 && r.bottom > 0){ el.classList.add('in'); return false; }
+        return true;
+      });
+      if(!revealEls.length){
+        window.removeEventListener('scroll', onRevealScroll);
+        window.removeEventListener('resize', onRevealScroll);
+      }
+    };
+    var revealTicking = false;
+    var onRevealScroll = function(){
+      if(revealTicking) return; revealTicking = true;
+      requestAnimationFrame(function(){ revealTicking = false; revealCheck(); });
+    };
+    window.addEventListener('scroll', onRevealScroll, {passive:true});
+    window.addEventListener('resize', onRevealScroll);
+    window.addEventListener('load', revealCheck);
+    revealCheck();
+  }
+
+  // treatment tabs
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.t-tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.t-panel'));
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){
+        var on = t === tab;
+        t.classList.toggle('on', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      panels.forEach(function(p){ p.classList.toggle('on', p.dataset.panel === tab.dataset.tab); });
+    });
+  });
+
+  // booking widget
+  var fieldChips = Array.prototype.slice.call(document.querySelectorAll('#fieldChips .chip'));
+  var dateChips = document.getElementById('dateChips');
+  var timeChips = Array.prototype.slice.call(document.querySelectorAll('#timeChips .chip'));
+  var state = { field: fieldChips[0].dataset.field, date: null, time: null };
+
+  fieldChips.forEach(function(c){
+    c.addEventListener('click', function(){
+      fieldChips.forEach(function(x){ x.classList.toggle('on', x === c); });
+      state.field = c.dataset.field; renderSummary();
+    });
+  });
+
+  // dates: tomorrow ~ +10 days, Sunday closed → 7 open days
+  var days = ['일','월','화','수','목','금','토'];
+  var pad = function(n){ return n < 10 ? '0' + n : '' + n; };
+  var base = new Date(); base.setHours(0,0,0,0);
+  var count = 0;
+  for(var i = 1; i <= 10 && count < 7; i++){
+    var d = new Date(base.getTime() + i * 86400000);
+    if(d.getDay() === 0) continue;
+    count++;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'chip date';
+    btn.dataset.date = d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+    btn.dataset.label = pad(d.getMonth()+1) + '.' + pad(d.getDate()) + ' (' + days[d.getDay()] + ')';
+    btn.dataset.day = d.getDay();
+    btn.innerHTML = '<span class="d">' + pad(d.getMonth()+1) + '.' + pad(d.getDate()) + '</span><span class="w">' + days[d.getDay()] + '요일</span>';
+    dateChips.appendChild(btn);
+  }
+  var dateBtns = Array.prototype.slice.call(dateChips.querySelectorAll('.chip'));
+
+  function selectTime(t){
+    timeChips.forEach(function(x){ x.classList.toggle('on', x === t); });
+    state.time = t.dataset.time;
+  }
+
+  function applyTimeRules(){
+    var day = state.date ? state.date.day : null;
+    timeChips.forEach(function(t){
+      var tm = t.dataset.time;
+      var off = false;
+      if(day === 6 && tm > '14:00') off = true;                 // Saturday closes 15:00
+      if(tm === '19:00' && day !== 2 && day !== 4) off = true;   // evening clinic Tue/Thu only
+      t.disabled = off;
+      if(off) t.classList.remove('on');
+    });
+    if(state.time){
+      var sel = timeChips.filter(function(t){ return t.dataset.time === state.time; })[0];
+      if(!sel || sel.disabled) state.time = null;
+    }
+  }
+
+  dateBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      dateBtns.forEach(function(x){ x.classList.toggle('on', x === b); });
+      state.date = { iso: b.dataset.date, label: b.dataset.label, day: Number(b.dataset.day) };
+      applyTimeRules();
+      if(!state.time){
+        var first = timeChips.filter(function(t){ return !t.disabled; })[0];
+        if(first) selectTime(first);
+      }
+      renderSummary();
+    });
+  });
+
+  timeChips.forEach(function(t){
+    t.addEventListener('click', function(){
+      if(t.disabled) return;
+      selectTime(t); renderSummary();
+    });
+  });
+
+  if(dateBtns[0]) dateBtns[0].click();
+
+  function renderSummary(){
+    var el = document.getElementById('bSummary');
+    if(state.field && state.date && state.time){
+      el.innerHTML = '<span><b>' + state.field + '</b></span><span><b>' + state.date.label + ' ' + state.time + '</b></span>';
+    } else {
+      el.innerHTML = '<span class="ph-text">진료 분야 · 날짜 · 시간을 선택해 주세요</span>';
+    }
+  }
+  renderSummary();
+
+  var form = document.getElementById('bookingForm');
+  var nameEl = document.getElementById('bName');
+  var phoneEl = document.getElementById('bPhone');
+  var consent = document.getElementById('bConsent');
+  var consentWrap = document.getElementById('consentWrap');
+  var consentErr = document.getElementById('consentErr');
+
+  consent.addEventListener('change', function(){
+    if(consent.checked){ consentWrap.classList.remove('err'); consentErr.style.display = 'none'; }
+  });
+  [nameEl, phoneEl].forEach(function(el){
+    el.addEventListener('input', function(){ el.style.borderColor = ''; });
+  });
+
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var ok = true;
+    if(!nameEl.value.trim()){ nameEl.style.borderColor = '#B0412F'; ok = false; } else { nameEl.style.borderColor = ''; }
+    var digits = phoneEl.value.replace(/[^0-9]/g, '');
+    if(digits.length < 9){ phoneEl.style.borderColor = '#B0412F'; ok = false; } else { phoneEl.style.borderColor = ''; }
+    if(!consent.checked){
+      consentWrap.classList.add('err');
+      consentErr.style.display = 'block';
+      ok = false;
+    }
+    if(!state.field || !state.date || !state.time) ok = false;
+    if(!ok) return;
+    document.getElementById('bDoneSum').textContent = state.field + ' · ' + state.date.label + ' ' + state.time + ' · ' + nameEl.value.trim();
+    document.getElementById('bDone').style.display = 'block';
+    var submitBtn = form.querySelector('button[type=submit]');
+    submitBtn.disabled = true; submitBtn.style.opacity = '.45';
+    document.getElementById('bDone').scrollIntoView({behavior:'smooth', block:'nearest'});
+  });
+})();
+</script>
+</body>
+</html>
